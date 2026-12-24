@@ -38,7 +38,8 @@ import sys
 import time
 import urllib.parse
 import xml.etree.ElementTree as ET
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -220,8 +221,59 @@ GN_TOPICS = {
 }
 
 HEADLINES_PER_FEED = 8
+# Headlines older than this are dropped before Claude sees them. Google News
+# sometimes returns months-old articles even for "when:1d" searches.
+MAX_AGE_HOURS = int(os.getenv("MAX_AGE_HOURS", "48") or 48)
 API_URL = "https://api.anthropic.com/v1/messages"
 WEB_SEARCH_TOOL = "web_search_20260209"
+
+
+# ─────────────────────────────────────────────────────────────
+# Freshness check
+# ─────────────────────────────────────────────────────────────
+
+def parse_published(text: str) -> datetime | None:
+    """Turns a feed date ('Wed, 23 Dec 2026 07:15:00 GMT'), an ISO date, or a
+    SerpApi date ('5 hours ago', 'Apr 18, 2026', '12/18/2026, 08:00 AM, +0000 UTC')
+    into a UTC datetime. Returns None if it can't be read."""
+    t = (text or "").strip()
+    if not t:
+        return None
+    now = datetime.now(timezone.utc)
+    m = re.match(r"(\d+)\s*(min|minute|hour|hr|day|week|month|year)s?\s+ago", t, re.I)
+    if m:
+        n, unit = int(m.group(1)), m.group(2).lower()
+        hours = {"min": 1 / 60, "minute": 1 / 60, "hour": 1, "hr": 1, "day": 24,
+                 "week": 168, "month": 720, "year": 8760}[unit]
+        return now - timedelta(hours=n * hours)
+    if re.match(r"(just now|today)", t, re.I):
+        return now
+    if re.match(r"yesterday", t, re.I):
+        return now - timedelta(days=1)
+    try:
+        d = parsedate_to_datetime(t)
+        return d if d.tzinfo else d.replace(tzinfo=timezone.utc)
+    except Exception:
+        pass
+    cleaned = re.sub(r",?\s*[+-]\d{4}\s*UTC$", "", t)
+    for fmt in ("%Y-%m-%dT%H:%M:%S%z", "%Y-%m-%dT%H:%M:%SZ", "%Y-%m-%d", "%b %d, %Y",
+                "%B %d, %Y", "%d %b %Y", "%m/%d/%Y, %I:%M %p", "%m/%d/%Y"):
+        try:
+            d = datetime.strptime(cleaned, fmt)
+            return d if d.tzinfo else d.replace(tzinfo=timezone.utc)
+        except ValueError:
+            continue
+    return None
+
+
+def is_fresh(h: dict, max_age_hours: int = MAX_AGE_HOURS) -> bool:
+    """False for headlines that are clearly too old. Headlines with no usable date
+    (outlet RSS feeds, arXiv) are kept, since those feeds list newest items first."""
+    d = parse_published(h.get("published", ""))
+    if d is None:
+        return True
+    age = datetime.now(timezone.utc) - d
+    return age <= timedelta(hours=max_age_hours) and age >= timedelta(hours=-24)
 
 
 # ─────────────────────────────────────────────────────────────
@@ -259,7 +311,7 @@ def fetch_feed(name: str) -> list[dict]:
         if title:
             out.append({"title": title, "source": source,
                         "link": (item.findtext("link") or "").strip(),
-                        "published": (item.findtext("pubDate") or "").strip()[:16],
+                        "published": (item.findtext("pubDate") or "").strip(),
                         "related": related_coverage(item.findtext("description") or "", title)})
         if len(out) >= HEADLINES_PER_FEED:
             break
@@ -299,7 +351,8 @@ def fetch_serpapi(query: str, api_key: str) -> list[dict]:
             src = src.get("name", "")
         if n.get("title"):
             out.append({"title": n["title"].strip(), "source": (src or "").strip(),
-                        "link": n.get("link", ""), "published": n.get("date", ""),
+                        "link": n.get("link", ""),
+                        "published": n.get("iso_date") or n.get("date", ""),
                         "snippet": (n.get("snippet") or "").strip()[:300], "related": []})
     return out
 
@@ -387,6 +440,10 @@ def gather_seeds() -> tuple[dict[str, list[dict]], dict[str, dict]]:
             found += fetch_arxiv(sec["arxiv"])
         for url in sec.get("rss", []):
             found += fetch_rss(url)
+        stale = [h for h in found if not is_fresh(h)]
+        for h in stale:
+            print(f"  - dropped old ({h['published']}): {h['title'][:70]}")
+        found = [h for h in found if is_fresh(h)]
         for h in found:
             key = re.sub(r"\W+", "", h["title"].lower())[:70]
             if key in seen:
@@ -416,7 +473,9 @@ def build_prompt(today: str, seeds: dict, yesterday_headlines: list[str],
     for s in sections:
         seed_lines.append(f"## {s['id']}")
         for h in seeds.get(s["id"], []):
-            line = f"[{h['id']}] {h['title']} — {h['source']}, {h['published']}"
+            d = parse_published(h.get("published", ""))
+            when = d.astimezone(TZ).strftime("%d %b %Y %H:%M") if d else (h.get("published") or "date unknown")
+            line = f"[{h['id']}] {h['title']} — {h['source']}, published {when}"
             if h.get("snippet"):
                 line += f"\n    snippet: {h['snippet']}"
             if h.get("related"):
@@ -452,6 +511,10 @@ Do not repeat these unless something genuinely new happened; if so, say what's n
 {yest}
 
 # Rules
+- Only report events from the last 2 days. Each headline shows its publish date (Dubai
+  time); skip any headline published more than 2 days before {today}, and skip stories
+  that read like old events resurfacing (anniversaries, explainers, "history of"
+  pieces), even if they look important.
 - Current facts (events, numbers, quotes, who did what) must come from the headlines
   above. Never invent them. If a number isn't in the headlines, leave it out.
 - You may add short, well-established background (what an institution is, how a policy
