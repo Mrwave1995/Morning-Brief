@@ -1,41 +1,35 @@
 {
- "overview": "Year-end day dominated by India's new Delimitation Commission, a deadly Kashmir snowfall, renewed US-Iran tension that pushed oil higher, and a weak rupee heading for its worst month since March.",
+ "overview": "Friday's news is dominated by a deadly Himalayan avalanche in Kashmir, fresh US-China and US-Canada trade friction, the Cuba crisis, and an oil-driven sell-off in Indian markets as tensions around Iran and the Strait of Hormuz persist.",
  "market_snapshot": [
   {
    "label": "Sensex",
-   "value": "81,650",
-   "change": "+103 pts (early trade)",
-   "direction": "up"
-  },
-  {
-   "label": "Nifty 50",
-   "value": "25,113",
-   "change": "+34.8 pts (early trade)",
-   "direction": "up"
-  },
-  {
-   "label": "USD/INR",
-   "value": "93.85",
-   "change": "rupee down 14 paise (early trade)",
+   "value": "81,926.59 (early trade)",
+   "change": "-322.59 pts",
    "direction": "down"
   },
   {
-   "label": "WTI crude",
-   "value": "above 79.00",
-   "change": "up nearly 4% on Iran strike reports",
+   "label": "Nifty 50",
+   "value": "about 25,200 (early trade)",
+   "change": "-0.43%",
+   "direction": "down"
+  },
+  {
+   "label": "USD/INR",
+   "value": "93.90 (early trade)",
+   "change": "-44 paise",
+   "direction": "down"
+  },
+  {
+   "label": "Brent crude",
+   "value": "surging in early trade",
+   "change": "+7%",
    "direction": "up"
   },
   {
    "label": "GIFT Nifty",
-   "value": "not stated",
-   "change": "down 32 pts (pre-open)",
+   "value": "pre-open indication lower",
+   "change": "down about 137 pts (early reports)",
    "direction": "down"
-  },
-  {
-   "label": "Dollar index",
-   "value": "above 107",
-   "change": "stronger",
-   "direction": "up"
   }
  ],
  "sections": [
@@ -44,66 +38,54 @@
    "title": "Spotlight",
    "items": [
     {
-     "headline": "Former Supreme Court judge Satish Chandra Sharma named to head Delimitation Commission",
-     "summary": "The Centre has appointed retired Supreme Court judge Satish Chandra Sharma as chairperson of the new Delimitation Commission, with Chief Election Commissioner Gyanesh Kumar as a member. The panel will redraw India's constituency boundaries.",
-     "detail": "Reports say the commission has been given two years for the exercise, which Congress notes is shorter than the six years its predecessor took. Government sources say it has been normal since Independence for a serving CEC to sit on such panels, and the Election Commission has pointed to past practice in defending Mr Kumar's inclusion. Delimitation is the process of redrawing constituency boundaries based on population, and it is politically sensitive because seat shares can shift between states and regions.",
-     "analysis": "The debate is less about the chair than about whether the Election Commission should sit on a body that redraws boundaries; watch how the timeline and membership are argued in Parliament and the courts.",
+     "headline": "Avalanche buries Gurez village in Kashmir; death toll above 30 with dozens missing",
+     "summary": "An avalanche buried the village of Gurez in the Himalayan Kashmir valley, and reports put the dead at more than 30 with dozens still missing.",
+     "detail": "Heavy snowfall has hampered rescue work, and Jammu and Kashmir chief minister Omar Abdullah has said villages are cut off. Omar Abdullah also said even the Army did not know the exact situation early on, which has drawn questions about the pace of the rescue operation. Figures differ between outlets, with some reporting at least 65 killed, so the final toll remains unclear. An environmental group in Kashmir has argued that ignoring ecology carries a human cost, linking the disaster to wider concerns about development in fragile mountain areas.",
+     "analysis": "Casualty figures are still shifting across outlets, so the official count and the pace of recovery in cut-off villages are the things to watch.",
      "sources": [
       {
-       "name": "Live Law",
-       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVE56M0hUUnY1QmlDYk1lS3VJY1RGRWVnYUoybmRCeUo1SFJlWFJpdnlwRGEzNGJiNU53M0lNRzQ2VjRYUkdkZlN4S3owdU9pcFhjRDk2dVd2YmJSVG9QaVQzUlZERUFZemFGNXAyV1hFdkk3X2YwbXZWclcweUs1ak5xcGdUSHV6SlFLWTJXOFVGWW9pM2NJeF9GM05ldXlBUlhlMXF0QTJlSEtFUU9wZm1vbElEaEpnYXpTbGRxSWNWbjVKSjIxb0RKNERVd9IB0wFBVV95cUxNRHdsQWM5RWR0UTlRQkVMLWpZTFREdWtrOWlwYnp6ZFRTeS1EN2RmNnQ1Q3oxWTVDUndINHRIdnBQMGhrUXZTZjZxZjhCSE5LbXE1eFJWREdIdjJXV2kzNXNRWUhWRkNTbFZOUEdlRVhmS3ZnSmoySE0wU1NJT196T2VpNjZYTUxuZGoxdFM3NDh1ZEN2NEJ6MlFsODktU1poWmhlTDhBRGdqUUFaTGpsWkZaUVRpOUUyMzhUM1JUUXVUQWt2akJuaFJBdld4NHFKRTB3?oc=5"
+       "name": "BBC",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBNTdWZnJPejYyNi02TEtUV2h6LWR2TFdsN3g1VS1TaE9mRGhIUVdVZXdBNnFSWC1sVjcxRlpJeF9KejdwSkR4RUNUNUUxMDZaTDRyLTF6a2VLQ2s?oc=5"
       },
       {
-       "name": "The Indian Express",
-       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSUlEQkFKSGhmQWp3cnBvN3E4MDM2N1hJLThvbDROV05JbXA0RDVDSkZQYjhYaWMtZGp2MUlaNTUzLVBpa296el9NY2hCTGtEZGFVWXRUcE55ME1uTHBrR3VhT3U2cDZ3V2lnSHk1N2lfc3B3NzRhUmZITGtPMjhWV1BkcU0xU0cwQ1JraDNUTnFvc2hIb2lKMGZFcW9KSW5oYmhIV3YzNWtKbFhLTWdFSHlKdllBOWZBUVZPa0FPSktrOWRBRFNMSFdKbWhxSTJQVVJtVmhsQUFBMzdXeXfSAeQBQVVfeXFMT3c1ZUtNaUNFaUhWdXdzSV9WbENvT25aUnN0N3RXNDN4U1REdlFCY0s5a1BEbHk5QmJfdnVxcWRDRzM5VnVISXgyU2hKQzdqc0JpQlp4RExqVnVleWNGaVJZRVRFWV9ITk5tSU53UHVkanVrbkVQc2R1c2UyYTJTZXdXZXU4VEJfd1dvZDBheFhfRm1abm4wamlmZWtZNHV3VXlyZHd2V3U3NlJtS2xTN09MMGJGei1aVnVfamZya25FNTVpcXhFYVY0T3l6RThCQlJBQXFnTE9BM1JrUS1YdUNDdmh1?oc=5"
+       "name": "ITIJ",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaFUtU0hzX0huXzM5R2FNUmdkQ0YtT3lTaFpiaENwR3ZFanN3dkJOQVk0NTF5MDE1aS1XclRaYUZiRXdnbWdKVUdmell3YXhYdHVLMFlpYkFsSWgtWmpiWFliTHRGYUJrQlpqZlVtcFJ0ZkNFRUF5cVczSUpVSnZmazhDUQ?oc=5"
       },
       {
-       "name": "The Economic Times",
-       "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPbVZBNVNDak5fTjg2ME1aZF9ZR1Rkblg3VTRGYTJYWTFCbzFYOWZyQmFKOVBSUTY4cnZFZ3ZDQUE5N29wWFIxOTA5alpjdnlZRE1NUXg0S1FfRnh3Y05heHdsOVplMkl0ZXFISFFvZGd2OE5IMTJjVlFVemhXYndYSUhlclZLRjNDS25uMU5uM0dENGZEd0ZWR3Y4OWpHMFA0UjR1eTNDWlp6bTJLNGlOY29WUjN3dnUtUFUwSDJCU3Z6M3pod25sck9WZFZTcXNicHE3R012ejJYckliVjBidm1MVmk5dFpyOVdJQ0N3VXVoWFnSAfgBQVVfeXFMTVFDOWdBRWRocjVhb1ZLRWxUcmQ1d05vT1BBekZzaEJmSkRJaC13M3F3TTUtTDdETU1fY2VxTDY2SGRQRU9HX1YyeTVNSG45SWhjZmlHYi1TQ3RpYVpUTXZUSGpoZ0JwZGs0c0FxUjVmN3ZyU2ZCQ0JMUHdHYVEyWmFkMWZZMGF3Ymg1dHVRNEtWdWRxMXltNVltSW9RS2NiSFJuc1dSZy1TZzVoTGdOS1pEYmZYaDZDS3FqZy1UbHVfWFhsSm1Idm5xNDRFU1pGNXl2TFFHR2dNc2NaelcxdnppZGhkbEVsX1RGTzNSV0RGYVVUS1J4WTg?oc=5"
-      },
-      {
-       "name": "Business Standard",
-       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdWJPRUZHR0tJXzNxbmFLTmFmUUFaM0h5UGdfSy16ZHY4ZjNoQkpHbkpTdnVmSndpOVowdnVfSlhwbV81LVVVd05HdkZXMmNERHJQREdWX0VxUGVjRmxELW9hcEh1ZXB2NUFfSklfbUtGS2plN1BpTGZ1dW8wQ1FPcWhSSWFOUmswMmhpTHo3YlM1VzN1MXdycW1JQmVDczJ5Y0ZiZzlnREIxWHVfMDRyVE1HSG9JbUtGU2RTWENNUlFXNVFKdkptUFN3UVFadWdCMWh5NTZva9IB3AFBVV95cUxNN2hqTVRROXZPRlo5UUczVE0yOHJneDI3d0ZPNUV3Tjd5LW5DcDJNZkFzT3o0amdzV1RZVWFkWnExeXZScldFMjcwOHhqWUNpOFcxS090dXozZjZ1b3NEN21LeTlwajNlaGdYdTRqM0RLb29oQlBCZlQ5YWpoRlA0SWFfM3BwMkF2dDhLdXlXZ3gydVM2b0hqbDZNcXVpLUZsLUVlU3FwMlNJelhLUXNqMElFTEExeC1hT3hFcVI4cUYwVDVrU2l5dXZ5SHZ2bGpJcVN2WXVSVzljeFkz?oc=5"
+       "name": "The Tribune",
+       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWVI1TVVNVXdRYVFQZ3J2LUh2Z3pxclYxenlFVnExRFdFMlRqc0ZjVHhXUE4wS0FUMDI1Q3hrT2VEV1NMMHJLbjFjMElFSEY1ZGVySDUwbWpqN1Vkc0stcHZVRmswYldhVWJfMVR3eElvR3BpSURRVGgtLUswbHZRN01rLXZrMWZuZUstNTQyNFVCWFZkeGdBRkVkek5ZZUdSUjg4R2YxRG9zaFVUaV9xc1k3ajNtT0ZPSmhRVVdBTFVSVmRnZFphaTRramHSAdABQVVfeXFMT2dnS0JtVlVmS2wxZFpLNklZci0yOENGUE5CLXd0dExpRXE2YVVjZnhBMTIxUzY4ZVRlUk8xSUo1STJDY0hYSURqZHhieUR3YV9hNjY2WXE3RHFEZWxUcXA2a2o0UU5GYTJEOEJLaUZzZ3ZhMlZoaGRmRTVBUlNpS0g2dUlGM1h5M19Ba3U0TkFaLWVQV25YTGpWX3NiQTZ3UERiaVlaU3lycFVCSnIwRlVZdVNaS3pSM3lNcHdGcmRsQnRVVFFjMUNDTkNFVldEZw?oc=5"
       }
      ]
     },
     {
-     "headline": "Heaviest snowfall in decades kills 25 in Indian Kashmir",
-     "summary": "Officials say the heaviest snowfall in decades has killed 25 people in Indian-administered Kashmir, with avalanches also hitting parts of Ladakh.",
-     "detail": "Reports say more than 1,000 stranded tourists and locals were rescued, and avalanche deaths in Jammu and Kashmir and Ladakh have reached 23 with three others still missing. Roads and air travel were disrupted during the peak of the storm, which follows days of stranded travellers in the same region.",
-     "analysis": "The toll and missing-person count may still rise, and the focus will shift to relief, road reopening and whether warning systems worked as intended.",
+     "headline": "Pentagon report questions China's nuclear targets and Taiwan military planning",
+     "summary": "A new US Pentagon assessment says China's nuclear stockpile has stalled in the 600s and questions whether Beijing will meet its 2030 target.",
+     "detail": "Reports on the annual assessment also say China rehearsed keeping US forces out of a possible conflict over Taiwan. The Pentagon says China has advanced its military capabilities as concerns grow over Taiwan. Indian outlets have analysed what the report means for China's military growth and its ties with India. Pentagon assessments of this kind are long-running, public benchmarks and are often used by governments to set defence planning.",
+     "analysis": "The reported stall in warhead numbers and the Taiwan rehearsal are likely to shape debate in Washington, Taipei and New Delhi about deterrence in Asia.",
      "sources": [
       {
-       "name": "Reuters",
-       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNb1QwSHVEbHhWN0g3TnE3RWpOaEthM0ViYmpYNkxxOGJ6dFZ4RVFqQk91ek10UUx0bjNOZ2RaVDY4U3JQbVdLeWF0Ry1zY01mbWRlN1RtWmNqNWRYWkFDaFZBUjEyNENEZTNHVDFRLTVYb0xDRWJKUmR2aWxaOWVtaWtnYy15dGdFTThRNkFnU2U0amlLd09qclZ3NmJwdXJJQ3RBeEhRY0pSWUZ2WTJSRUJXZmpVZUY2V2lMNjRNZw?oc=5"
+       "name": "The Times of India",
+       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNUG96dFdkV2ZjZFN1c3Q1M0dnT0s2dUh2VXU0eUh3QV9rREdHeEZKT0JndF90OUh4c1pLOE01REN6MmpCanNMN0hvMFdsVGJfcHY2SDVBSzZYOHY5M2FQcFBNSFVEbmZYZ0daNmd6NXEzTjE3al80Sml4cVdIUkU5N3BsbzczQk82U21ZVW9aY3VQb0gycFFGWEZoWTFYZTZibl9yaTItTzY3c2I0aXJfd0hvSUkzRHFMb2RYVXhrTDdkOVUyMXJDaWp2Uy02VldWc0U1a2MyM3BLUkZ2UV92eXBGdm50c1VKeXc?oc=5"
       },
       {
-       "name": "Deccan Herald",
-       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOdWZLTng5LWctSmF6NjRNQm1LLUthREY1WmU5ekJacHJHaXMzWWpLaHB3VUpWTjA3Z3d5NlhUdW9mZ1ZBTjNuWkxUQkw3MkExbUpXd1BBNGFnbk5lVnlXT1dsbEY4OTdQcW1BQlAyUW9DT21xcnZzYTQtR1NDYms3eE5LeUhEWHk2anEyMU95Z2JKRk5DTkRVYmdrYVBNOUVzTHBObWdMWENFTkVwd3FqMTAwdkE2T1NkNndKOHhra3hpQ2xTbTR6QXRSYnA3VE9semVHcTRsa2RpQlc3aWl5WXRaekdHWExIZExUR1dR?oc=5"
+       "name": "The National",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRFBwZHNlRi1Jdy10MGlvbWFhdUlkMTBYUWNpYVdOOFhzQm1UUWl0cXRFdzZqRi1oUnBiRVBNTjlaUkdKaC1UQVZLWjlQUzc5bU1Ub3lpRFVHTHVYN1d2V0tyRHFDbG1rZU5iZkZCazZmZXhJR2NGNXc0LWtpenpLZzgwTnRBUWR6cXZoeDZBLU8wbkNRZmFFRGM0OA?oc=5"
       }
      ]
     },
     {
-     "headline": "Trump weighs new strikes on Iran as tanker attacks raise Gulf tension",
-     "summary": "Reports say US President Donald Trump is considering fresh attacks on Iran, pushing oil prices up nearly 4% in one session.",
-     "detail": "Reports cite seven tankers hit in the Strait of Hormuz, a key oil route, and Iran-backed Houthis claimed attacks on four Saudi sites, including energy infrastructure. Analysts describe the conflict as expanding across the region, and India has reportedly deployed 20 naval ships in the Arabian Sea to protect trade. Trump has earlier said he controls the strait, while Iran has questioned talks.",
-     "analysis": "Any new strikes would likely keep oil, shipping insurance and the rupee under pressure, so the next few days of US decisions matter for India and the Gulf alike.",
+     "headline": "Two Indian seafarers missing after projectile strikes oil tanker near Strait of Hormuz",
+     "summary": "A Liberia-flagged oil tanker was hit by a projectile near the Strait of Hormuz, and two Indian crew members are among three reported missing.",
+     "detail": "Reports name the vessel as the VLCC MT Al Faya and say three crew members are missing, including two Indians. The strike comes as US President Donald Trump weighs whether to renew strikes on Iran, and as oil prices jump on the news. The Strait of Hormuz is a key route for Gulf oil exports, so attacks there quickly affect shipping costs and energy markets.",
+     "analysis": "The fate of the missing crew and who was responsible for the strike are not yet settled in the reports, and both will matter for India's diplomacy with Gulf states.",
      "sources": [
       {
-       "name": "The Hindu",
-       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcFJUZXNQem81WTNob19DdkpmaS1NU0lXQ0dJZlVCZnhtOE5UMDNtQkRNeU9CMGs1anZmNGdpQkZBdjFYLW9RMGd4ZE1zd0M3WG95VVhCYWx4RFlJSWlDaTJycVU2TTN1M1ROZTV6NDFHeUViMVBFWVdHbWRlSHV4UTVHQWZpcGlLZjdsZEVZeF9EWF93ejRnT0EwNEVCdHUxcmtVQ0VlUjjSAa8BQVVfeXFMUE0xQnpRcEVNYmNRY2xXX1MyZHlnaHhaOGJlRlZEby01VF9GUVRXNUlqN3BUV0h2SDUtVTNfY3ZXa0h6Smp4RzB5RDNzOTAtbTRBWkNoa2lXZzdHeWFpOEIzOWdBSWlCWkNTQVBlalRSNGZXOHozVzRMZ1RTbVQtcWY4dEx6bHJnSGM4SlRoUWFfdW53ZDFPYm9jSmJmbUtjNXhHbUVyOWszd3d4czU2cw?oc=5"
-      },
-      {
-       "name": "Forbes Middle East",
-       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOS09ZZFo0bGc5bThnaEdtajR5Yl96VTNGTVpnUWdkNjQ3U3M5ZTV0M001N3Q0cVRjT1hoVlhlNUxXdWVFcDFfWFdiOHdQWjBscE83dVRaYlFEa3Ayd01xSnNudDJNN0dIX2xLMDlXSll1b1NpRmhJejVSRTVDeGhtc2FrbWU0dnBHSXNPUWlnUk1STDFZckMzUUdZSGdvZllFWWx5ZXhMbFZyN1k?oc=5"
-      },
-      {
-       "name": "DD News",
-       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWDh6Q3N1cGNPRnRIWVJGd0dXQmxwTWdPLXBOcHc0WGc1Q192bkE3NlVPNS1lUXpLdUVIcVBCaXBoSzMzcUJUT2FLbjNNX1owR2Vfd1BVSmxZaTB6aEZqdVNJVlRHaHJNSjRJNm55Z2pZSlBfYW9jTGtZMGp1UjA4V3VKeENyS2wyMXVQaTIwTTJLYUFDdlNDaVJCVXhvVWZ0QUlkeQ?oc=5"
+       "name": "The Times of India",
+       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPdUhCUkI3RmI0eTlGc3JaU0dIalgwbzZna2tsaU9ibW9HNDQtTVdnQjhNZmNGR192bTI3UXV4VEdFX183ZEZSUEdVRDBmMHlvQ2V4WjZWM2tyc1g3c2hpUEtCTEFEVTVLTnNQZkpORWxDMkJ5QjNZRkhzOXVFUVJEYUxZMDk0UDNNcllYY2JHdnhCMEViMDhLenU0Z2x3WFN6cWxWZ2V4Vm9KYXRwSE96VklVMzRURndlRC1iLVJJbFRoN0xTdWE2TXgwUERZS19NLVFVWjljSHNXR3dEenJyblRHRnhtOHpvYmc?oc=5"
       },
       {
        "name": "Reuters",
-       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOVF1VjB6Skp6NGtCUVhWZ0NkQ3NqZmxVYkNpYUVXb1dGNGUxM1MwcnllcXc1cHRFSkpIbkcyWGtpMkRjc2x2NDh0bEE3NVFYQ1BhYmZ1cVl1LU00cjFjQ1hqS1FRbUxZZTc5NTdvQTlxalRYOEpBdlVLZHdMXzVTUmtCQ2hoaXQtMVlQVGo4Y1lpdEpMR08yeWNfYkNZVnBsa1pWTXpkVHNhWHFzYVQwYmhWZ2JoTFBNcFUyZjln?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5"
       }
      ]
     }
@@ -114,82 +96,78 @@
    "title": "World",
    "items": [
     {
-     "headline": "US intelligence finds Cuba's leadership still firmly in control despite pressure",
-     "summary": "US intelligence reportedly concludes that Cuba's leadership remains entrenched after a year of Trump administration pressure, even as Trump says talks are going well.",
-     "detail": "Trump has said Secretary of State Rubio is holding 'extremely good talks' with Cuba following a US strike on Havana, while also warning that patience is not unlimited. A report says US intelligence has not found Cuba developing the missiles Trump cited. Cuba's president has vowed never to surrender, and the US has urged Americans to consider leaving the island. Analysts compare the situation with the earlier US operation in Venezuela, and several commentators argue the Cuba approach will not produce the same result.",
-     "analysis": "The gap between the public claims of progress and the intelligence findings is the key thing to watch as diplomacy and pressure run in parallel.",
+     "headline": "Cuba's president vows not to surrender after US strikes, as Washington invokes a Cold War law",
+     "summary": "Cuba's president has said the country will never surrender after US strikes, and Trump has invoked a 1950s anti-communist law in response to the crisis.",
+     "detail": "Cuba's president said a pots and pans factory was hit, and the Cuban government has framed the strikes as an attack on sovereignty. Trump has urged federal investigations using a Cold War-era law that outlawed the Communist Party, which critics say is a sharp escalation in rhetoric. North Korea's Kim Jong Un has called the US action barbaric and urged Cuba to safeguard its sovereignty, while headlines note that Latin America has not spoken with one voice on the crisis. Cuba has long been under US sanctions, which is the backdrop to the current confrontation.",
+     "analysis": "Whether Latin American governments issue a joint response and whether the US moves from investigations to further strikes are the next things to watch.",
      "sources": [
       {
-       "name": "Hindustan Times",
-       "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPRXM4Zl9WV0M4ajVpVm1XNVJpeEFoZ1o2TEZQaDMwQ3EyeFAzNWdDSTE2ck02RnJrS3JmSjZWWG1fX3gzZERhMzluZkRTZTVvM1RpRjJBd0lWN3c2ZUMtTWtOdEpybmF3OUdlUXBVbndXY09aRVptSDFiU0VsU1d1U0xPX0dERHdxQV9zRmN0T1hYdDljZEpxeVotbjhJY0lnTXh3RVp2TTluOVhVNVFQaXlueE1FNzBVX1lDZXNkY3pqSGZmWjBkTjhpQzZIVnFjUTlCUEFnRzRpbzhmSnVZRUFKV2I1ajFvWmF4Qkd3VmRIREtQcERyUVFxNzlKb0XSAYQCQVVfeXFMTWYtU2UtTUktcXhOVG1KaDdjXzhuX1ZkcGZ4UGdBSWY1NFZPZ2MwSXhTelVKaG1WdDc1RFBMc2FkSncxTkN5UWtVTDdsUkxjckJKNXJhRUNBcGRvMDdnTlZLY01DUWVIVmc0TW1FSnVSUjNTeVBvQTlHQmFsNGxwYkxBa2EwZ2EybXI0a29aZEMxYkt0VVdwUGxETXB5Nl9Gb2hQQ2xnOTB4bVhVd0VZVHBtVEZUTXp5ck5CUzdFM2RodkxkV3M1djZQOGZBT015NG5DZHp3ZnRsUHpubGNPbXhLdjlIcy1IRzdkODNnWHkxWktfdEtwOEhOUmZaRi1KTlQ1Rkg?oc=5"
+       "name": "The Times of India",
+       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQYlQ1U19rR1dDMXlXNTgyQktoQWVBS3dJdndNVFQyM0RjNVdlLVlxZkw3R2VnZ1pFZk1QaTg2M0pvRzl1TmZ5cHBmQjU0YW9jXy0xelpQaXRBcTNpR056azZQNWRYQmtDSFNtcjlYZVZvZUJ0R3FtaG1CaG1QT3oyaFk4eThwZ2lRbHl4ZjdsNmlwMFhkOVRYNWl1YTVFZ0RGMGlCMWw1MXpqZHV6Nm1pdE16SmxSX1Zpam1CLTdyeUVFTTlTaHFnSFRvemJPVVRBTXpfRHhyQXpyTkR3VEQ0MFRhXzgyb25qb1UwS0hqRGRacmVQUDhV0gH8AUFVX3lxTFBiN0lJeVd6MElYRkdsa2h3NGlidHFSaElTVlVjLU1XSzZKdjFWT2hvby1tTDNCbWtkVGx6QUtwQW50TG1UNXFIN3hoS3I4QTY4VDZZX1hGaUJGek52YVRGZHVvRG9sYTJmOW9GVUJYaWV6WWFNTldMMlE0QncyMjdrbEt5S1lwcDc5cTg4Q0NrUFZsMjgtdTVVOUxkd2Zad3M4NEdJRFc0V2xGcUxVRW4xX2s4UHRJNzlWS3JpVTRidUJ3ay1MYVdybm10a2RPTk92SVVvaG55M296VVJ0bDlfM3ZSakxiUjJVTWdtcU5nLXVtQkNUWnl4RVhwbg?oc=5"
       },
       {
-       "name": "The Hindu",
-       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRjQ1YTZBVUE5elFKd2F0Yk5VbmZJSE51SmN5Qjd1WHREc2NpNWl1SkhtbmdMVFZOVmxkU0dLRmU1aG1fdUtiYXFxQWFQQzlKS2NXYjVGZFJOOG5wWkZYTTVJcnpZa25YcG9RREtiTkx1TXBNblVRR1M5ZDdFeXhaaGhXd1Z2Sk95ak5zRmlXNVBoVDRfTzZsbm52Q0dydVYxMnNwRVY0WlExQTTSAbIBQVVfeXFMUENydU5mS2pEVDhyZ1ZiYkZhLV9GMWpnaFZGTy0zNmlXb2NEalFLUGE0dVBES1hsUzhXa1BTQ0Rob0JLX0w0cDdJYnV6LTBDamRrTC1DX3BfQTRIQUNxeExtSVZQVE1MdVpFd0dUSWc3elY5ZEFsMHVDOVJuRElKWkVKTWsxN2VNbmNrVEV2TVRLeHcySTlTc21CM3N0RHd1WGlVOVA1SloxVWJCaVBwaFljZw?oc=5"
+       "name": "PBS",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSjQ2STNsamZITElRR2Nsbk0wdUNVTWhzMWJLR0dkS1JFTGhoNDk2RmdtWDRZNG92RmpydWdMNS1kSnNocFRPMUpJY05nY2Uzd2Ixa09mdmloVGlaOFVLRXhtVGlYNU5PVjZDTWRXTU5BeXdXbS1Ma0FySG1EMEc5cnFPUGRNdWxESU9nX2JpNkJKUXVhR2xuRTRDeXJOU0FqYXo3LU5pOFdUeWV3NnZwNmRsZWdRWGJS?oc=5"
+      },
+      {
+       "name": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMEhaWXRYdHVSUVJCSUZmb3RkSXZTR0xlakdaaVZ6dWN6ODd6SVBiV2VKTUxLdUhGUWNpZkFJTldBSnVLUFQzXzUtN18tSV95bEVqWjZtYnJNTlI1cldWclJqLXJlVWZ1Q2hXeVRWUWs0LWRkTkliNnVUYURvekRWWEpYNXhQb3AtQ196eDY1bVhDbmExeDNuWi1kb3A3RHNOSWlYYWN3YktUc1JCREREY2k1RTdKbDhLczFj?oc=5"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWExBQXlwNXk1eTRQOVUzUk14VkRLTDBzRmtEaGhMMDBnaHExLUJ0WUxyWWtyVXNPTGtsaGNQMlpLa2FBeFdzS1pmR0dQOEgzRzdoejcxOUEyRS11MkZCSGVOaXF4M1BKb0xvT3FsN1NpMGVvMDhYTVd5VnpEbEUyMXdCLTNubWR6OTJBTjdZU09LUUhQNDhCd1M0RFFxUWdGY01VX0V2My0zU3Zrb2phZDZn0gG3AUFVX3lxTE1zSVhrT24xYnUwTWtaOFNLM1VCNzdzNkV1bGY0TlZOa3E0Z1B4U0dtNTMwdGFvbGcwN1JFLVJaWHg5UUxZcm03cDNiUVZRMGRkcTlRdWNyYnM4TFcwVUdBUkZ4R3U4cjViOHNrcXlwa3lfVEVwaDV1VGh6bUNsQXg0LTFyREJPeVNMbFptNXBHTHNWamYwakN1TFR4OEMtNkgxZkYyUXVPb2ctemg0VXFQcFV1XzBCOA?oc=5"
+      }
+     ]
+    },
+    {
+     "headline": "Trump says no immediate Iran strikes as Tehran seeks regional talks",
+     "summary": "Trump has said there is nothing imminent on new strikes against Iran, while Tehran is pushing for a regional diplomatic process.",
+     "detail": "Reports say Iran plans to host a regional summit, with Egypt and Saudi Arabia among the expected attendees, and foreign ministers from Pakistan, Turkey, Egypt, Saudi Arabia and Qatar are due to visit Tehran. Iran's foreign minister has warned that his country is ready for a decisive response if attacked. Oil prices spiked on reports that Trump was considering renewed strikes, and the conflict has been a dominant theme of the past year.",
+     "analysis": "If the regional summit goes ahead with Gulf and Muslim-majority states present, it would signal an attempt at diplomacy, while any new US strike would quickly raise oil and shipping risks.",
+     "sources": [
+      {
+       "name": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5"
+      },
+      {
+       "name": "The Times of Israel",
+       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNY2dveDhzM09FSUpjWlhWOXVKRXAtZF9zTm1BbFZlQWdqQ2tWVGNCeDRWQUFfZ0ZMdGF3Y1Y2X2pna2VSeXh5TDEwR2RtSDlvXzNTUnc2WnNPZzV0OEw0ZkJTaEwtakR1UlZJOUxxWHFaNFlMeVhtRmJvbnNVcUhtQnMxRjhwZlNTbm1uWVFvX3NQc29qUnhJSGhiR0FoVmtrbTA4VnA1SjhKUVFaaWFOSVI3d2JmU3F6djhsdVRTNS01ZXRKU0U4NE9kb3FreVFjSWZYTHBwZkdLM2d3R3BPSUVfd0FPZTA?oc=5"
+      },
+      {
+       "name": "WANA News Agency",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWXVTeDB1SmpjdGpxRHBUNmhGTGxhYnBBektQQ21vZHNrZ2hLd09tcWdHalRwVThSNjZzZ01RV1NpRDRJcXlrMFlGQ01XSlFlUUhXazllTWpJZF9jdnI2cVdRLWFrbG9IV2Q5RE8wdWR3SVZyeUFsNV93YUd0NjFWS2lXczRRWVFhVkUyNTBOb3ljcjRrVV9WcUdIcTRnUQ?oc=5"
+      },
+      {
+       "name": "Tasnim",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZzZDUUlobi1UdHRIZURHdU13SWt5N0lrMTRwbm1vbVkwWnV1RDhMYlBYWE5qaVZTTHBmVG5JV2JOQmRTMkdMRFFpQUJDZmZNbFZsTGtSa05meEpGSXlDRTYwSmhyX3lKdTJXWDZaUWVXcWlEQ09sT3A2T1BsX3JEcC1QVnB6b1g0ZVhwaVV3YmlKOUo5RHpXd29UVm9kQdIBowFBVV95cUxNdERXZ1dLVUYyQ2hCQUJkd01JV2lsMlBXQ2d6SnRzRkRPdmhOai1aZ3REWjlsU0RvMkpZZ0I3Y0tNdGlXbmJWNFBOY1ZJSUlYNl9ldkgxc3V6Ym8yZS05REN4NUd3M2thRGJZU1FCYzJST1RGUGVOM0FHeGZERkFpcWVyWnFuZ2NpRDh5RGZzVmdaZkR2ZVh0WHU3Mzc0bGdmYmV3?oc=5"
+      }
+     ]
+    },
+    {
+     "headline": "Trump signs law banning Chinese cars from the US; Beijing vows countermeasures",
+     "summary": "Trump has signed a law banning Chinese-made cars from the US for 15 years, and China has said it will take countermeasures.",
+     "detail": "China's government has warned of retaliatory measures in response to the law. The move adds to a long-running technology and trade rivalry between Washington and Beijing, where cars, chips and other high-tech goods have been targeted by restrictions. Such bans are usually justified by US officials on security and industrial grounds, while China has framed them as protectionism.",
+     "analysis": "The form of Chinese retaliation, and whether it touches US carmakers, farm goods or rare earths, will show how far the trade dispute widens.",
+     "sources": [
+      {
+       "name": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR3JBQXFQTm9Cd1JvemdobEpzV05vQnZqdzZhN2J3T0I1Wkw3VTBSQmQ2UHNvY01VcVJOVU5VTFhiUmRiTnRKLVBNcEtsTWs5OTlXU2pnelN4RGZCbHhzQXpINFZBYUtab2htbERVd3h5YVI2Yk9HdkhvakZZUkkxcmxVdVM2andEa3NVeWJ6NEtXTHRVVy1pVDNidGdVMkNqaUlsYUU1Vl9VUUk?oc=5"
       },
       {
        "name": "The Times of India",
-       "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOaFpORXZHS3JCeWhJVnhrU2hENGlUUEp3Tm1PQi1BUHRQZDVqbURqN2VHREdkYW44ZWZ0VWltelVYMWRTMzBkZmdFWlVERWgwY1ROczB1eHYwb2tEU2taZ0RiZDl4QngzaEpRa2tGdy1kMUtHbjhsaEM2UWEwUW9EM0FTTzVLOWVNWG1JTUFPY3NQQVdYakNLSlU5VkU5M0hpNzY2emRSaGEzTy05V1NfUXJ2NndiT0RmTHNhdklvTU95eUhHWE5US2RIQ21BYU1jUEY2WVp4ckU0X25TWVRqSzRHNTlRaFVXN3ViVTRNd0FrczNvS3FiMUVZaEl2cWJRcFHSAYcCQVVfeXFMT3g5bWloUmNmU1VVS3REX0FRMzZGaGxPcVROa0JVUkt3NnZmWTFvRzR6Y0l5U1NJNGx2MjlUcmZPQUQ5bk8tNVBMVTh2T3JiWWEwZnFLYi05cU1oSkx5OFV2dmU0Z2dlYnVTOHdWX21DQTlCRlV4M2tKc2hsakpnaFVIcW1fOEt3eFlTUUNFQ2RXSU82bFBPallDei1VT0ZzZloxYUpSaGZVa0doOVBMQzBHX2p6NlBEbzVSN25ycXJKVzg4NUR0NlZsYnEzSDNEQTVHNzBub0ZpblZxcnZ3bUlGQWlvaWkzdE5WRExMWktMUGRPYjBiWjJFVXZZSnVId3BvejV5MkE?oc=5"
-      },
-      {
-       "name": "China Daily",
-       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE94ellzd21Gb0tzYjQyYXpicWhTUGtnd3V2X3Z2SF9BY1YwRTkzTUExMkk3OHZMTlNVa2RBRl9sRGpTZUk0MzM2bWREbzF6T1I3N2VFNGd6c0U0MDRYTmhrM25tam5vY08zOHluVW5GbE1hUzVjNG5laGNlTlN6UQ?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQM1VrOThWYXBHenNyMkhMVDlXLUFMQzZsMDREZ0k5cFRWM3B4a3RDbUZpeDZ3Z2V3UHFBLXZXWTJCZkp4MXBxUmU0RUVNVnY3c2FqRVJZNzRfc1Ixa3oxMjZMWmloWGtjYmJaNFhSb0wtWFNmaTd2T3lqQ1FUWGU5eXRmb2duU0RSdHJ4dzNUNVZyNlZqV0VaZktMRHgwTWJKT0pTWS1XT2Q2WmhuNms2UllJQlM0M1ktT3BNMGp4dGFhd2wzcmRIenZn0gHPAUFVX3lxTE8tV3FORGtYa2NPZGpZNEc4QUJvT2RpQUFfc3AtTE1Hdm5Ucm00enItaDQxZ2VyRnVIZEo5clNjTW5uMzYzS245TGFrQjlOekc1UXotZzIwOU5ROXJleGhXbzRYN05PeUViUTBFMWdpXzBlUTI3T1FWc0hUUEZaTDU5eGhabkFmYXlMaFo5X1JrMFhHcGlPdVdBdk1rQnoxOEZHbXJGdUE0d1NnN3lFakJ0ZGwxZWlFTFE5alRITWQ0T3ZDRDdDMUdMT2FHZ3NQMA?oc=5"
       }
      ]
     },
     {
-     "headline": "Russia and Ukraine begin a New Year ceasefire after deadly strikes and a prisoner swap",
-     "summary": "A short New Year ceasefire between Russia and Ukraine has started, following a prisoner exchange and deadly attacks in the days before.",
-     "detail": "Reports say Russia launched dozens of missiles and hundreds of drones at Ukraine shortly before the truce, according to Kyiv. Russia has also announced a New Year truce along the front line. A new round of trilateral peace talks is expected in Abu Dhabi in January, according to a Russian presidential aide. Europe has complained about its limited role in the talks.",
-     "analysis": "Short truces have often been tested quickly, so the practical test is whether the pause holds and whether the Abu Dhabi talks produce anything concrete.",
+     "headline": "US raises tariffs on Canadian cars to 35%; Mark Carney vows to retaliate",
+     "summary": "The US has raised tariffs on Canadian cars and auto parts to 35%, and Canada's prime minister Mark Carney has vowed to retaliate.",
+     "detail": "Outlets describe the increase as an escalation of the trade war between the two North American neighbours, with autos a central part of their integrated supply chains. Canada's response is expected to target US goods, though the details are not yet given in the reports. Higher auto tariffs typically raise costs for carmakers and consumers on both sides of the border.",
+     "analysis": "Canada's retaliation list and any US-Canada negotiations in the coming weeks will determine whether the dispute stays contained to autos.",
      "sources": [
       {
-       "name": "Al Jazeera",
-       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU3lMUTRQRTU4WW5LS05fY05FT1B2MW1RcW5kUW9uMEItY3hpUGM4ME9TRGNhWXVXZ0lVay10MEJyRnREeVRKMVdQY2NuaFFJWkJUUG1EOUp1TDRveW9YcktFVXZ4WVdmVDlaSlNkeWdCWVMyQi1ZeU8ydHpvZzFrUGtkTWFRRlRhUVl2MWZFcUd0N3duaVgzbWx1Q3NhOWx0LXVaeE1BbHE4YlBSVFF30gG0AUFVX3lxTE9nNFcwTzBrRTdHdGNfSGlfNERjR2dodWgwQkpwRFF1bUtqRXEzd1JZMV9oOS13WHZHZ1FQcm5BTEUweGp1WXlrM3FUem42NTBQUUt6NzVCQU44OTZyWVk2QS1rdHhkTktXSk1nMWtqbWh5a3JfY3V1Sm1PYXBmZ1RxMG9Kbkt3Qzl6ODNlUEl3N0I5bzVHTUp4U2FqeGpGd2lTMDUtOUhHWUR0TUF3a1poRHJweQ?oc=5"
-      },
-      {
-       "name": "News On AIR",
-       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZDBTUlU4VkhLNXhWZ2ZESTA2THRXY1hyODhGcU1HOEl6ZWVWNjB0a2lHOEFmT3o4WEtLQ3FBcVRsMTBvaG5FZnBZZG92UzRTZUNLYmRxeXdTMzVoczlXS29LQ1Z3ZXVXZzM2ZGdtbjZDUkpCLU5iUTlPQjBBWWxyLUR3VUx4UWJsUnh0VXZfMkpWTU5TcHV0UXZzNHhQUTB2OXNEemJGNHd5MklWcmJyMFlUX1hlMzlLR1FCRl8ybU9lendIWjJHNi1xVERPZ0lNX0h2ZnBVQm0yR2V5VTE3UmJn?oc=5"
-      },
-      {
-       "name": "The Kathmandu Post",
-       "url": "https://kathmandupost.com/columns/2026/12/30/why-2026-was-a-year-of-lessons-for-both-bjp-and-congress"
-      }
-     ]
-    },
-    {
-     "headline": "China's Xi Jinping and the US chip and car rules tighten the tech rivalry",
-     "summary": "Trump has signed a law banning Chinese cars from US sales until at least 2042, as Beijing vows to defend its interests.",
-     "detail": "Reports describe the law as keeping Chinese-made vehicles off US roads for at least 15 years. Beijing has said it will defend its interests in response. The move comes amid wider US chip export controls, and China has signalled retaliation in the chip area, with its rare earth export policy flagged as the next test in January.",
-     "analysis": "The car ban adds to a growing list of tech and trade barriers, and the rare earth response is the item to watch for its effect on global supply chains.",
-     "sources": [
-      {
-       "name": "The Guardian",
-       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMjkwX015VV9RMW93aU9RSUZEamFnNnRMdzNJVDQzQ19lWEIwZDFoXzV5SS1RYzVmMTF4UG1RYU1iT1pXQVoyNThnRVBIUk50TUhSRmJ3SXN0N0ZSRkF1VnBaNFBWWllIRUVxTWdYR1lPM1p5SVBKWWZrakRjR1lXcFFKX09GVngtNVZQb2xUV2RIVy1yU0xZUTBOYjVaVFBwUkljVEFEVnR6M1RP?oc=5"
-      },
-      {
-       "name": "The New York Times",
-       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRHhhamJ2TmxmMUoxbnVzY1lQak11ZHpoZGxsYVpWOWhpY1FOQ1VLbmlmNXg5Qlk5eFRzbHFBWi1iZnAtODJqWkgwSDlLWVhYT3pFem5SelhLMDUxV2p3MUZXdFJoTjQ4YUZNUXIzaWR3QjlpSG4xS2w1UjIzYU05SnQzYw?oc=5"
-      },
-      {
-       "name": "Forex Factory",
-       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZ3hMOXdmT0N1djRIR0ZtOF93ZkdEZkx3TWJsZ2tnbGJCR2lDNFJLbVJmblNiclpxZElnQXRoZ1pKckZNMy12SmRYNEtocC1OTTdJUU1ybF9YX3ZpZ0NCSnhmMkhrU2RmVEMyTWdBTWNWRjdPOXYxVmh3Zmpkc29zYWkyb2Izb05uVG5SUWtOdDlDU3JhYmfSAZsBQVVfeXFMT0JROW9zZFE4cGNyeVBrTVpEdFhiNi1mWHdKakM4bVd2Qk5zN09YcGpIUUJUTVp5azg0Yy1yY3ExNDlpNEF1QTlvX0RuY0xncU1FUGluNGQtTzFsUlBBWkMxRHZnTmxKRXAxUmlNM2thSjdHc0x5SEs4YXJvN3Vpamk5ZFVYOWJ6cXRWVVVXLTZnQmN0MXdWNVYxeXc?oc=5"
-      }
-     ]
-    },
-    {
-     "headline": "US ends trade benefits for Rwanda and South Africa under AGOA",
-     "summary": "Trump has ended the duty-free trade benefits for Rwanda and South Africa under the African Growth and Opportunity Act, effective January 1.",
-     "detail": "AGOA is a US programme that gives eligible African countries tariff-free access to the US market for many goods, and it has been a key trade link for many exporters. Removing two countries from it is a targeted move that will affect exporters in those economies from the start of the new year. Neither country's government response is included in the headlines.",
-     "analysis": "Affected sectors such as textiles and vehicle components will feel the change first, and the wider debate is whether the programme's benefits should be tied to political criteria.",
-     "sources": [
-      {
-       "name": "BusinessLine",
-       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRkRfaTFUdldZdWZTclFPNDhzWHp0WWw2eGZpQWxVd3U3N1p6QUFSZTJ2U1NKaDVIVWttdFhVd0F3d2dkUGU5X3lyQVRpa3oxVHJsbFVramFPZ1hZNTNYTXpTbUItcXZLVUl0THNSZURQNGFpY2pCc09iYURiMV95dzJMcldfRFgtU2I0REVoVlVlamFOTWxjZVZwSS1fZjBtZXhwTkxhUTQyQlNMSE40RDVsMlBnUkZlS3lRSGlHMXhEZGtnX0JjNkNvVEdSdUpHMDFCdDByZE04bTDSAeIBQVVfeXFMT1pxd3g1YnRkek9WTGh0d1JGUmdJOHg3ZG1nS2RRckV6N21hLW5tYjR3SThwanc2SVFzVGdqbVZseGNWelNrTy1jYllrNk1UT0J6NGhRaGtQMV95QkRoNnRaNjk3a0tsdEtPX0NacnBEWGI4eV9XdEVXTDYxWXRJQmxMVkp6SEFPRTN2WExEYmJ6cEpncmtUeTJKTDlTWFhrclFjY2pCYlF1NGt2Z3NaVVhxMXRoekxhWlEyZ1NwRFRMSzBmSkVnWXg5YkhIUy16eHVZQ3R4ZVYyOGozcmZzaFgxQQ?oc=5"
-      },
-      {
-       "name": "Anadolu Ajansı",
-       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSXBoczZrOXVGcnJnNHdfNTVyUUVWbXJ1Wk1jSEFkbVJCWTVSb2ZpSFZEZmRnRDBVSkR2NmdVY3p3Y2MyUkw0WDFGZER1ZXpmakIxcWsxSHRWQ3F3UUZmaDVqOW0yMnctOXBBczZOOC1VSGxiNThicGFoTlNKdlpfUUZ6Qjd6d29JVTFoZEREVEl0Z2huNWtzUkNJdVFQN3UyVjJnTkd3?oc=5"
+       "name": "NDTV",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeEM1d0hXaXk3b2FsLVR0UUN3c00zNXpCWTlWN1hmeHIyQlhwSkpKSW40NFVtblB1em40SWdMZzNRMEJoU1Vtb25OcGQ0cWpXdnZVWHJCQkhKdzJDMklGNkdhY2FLcnNkN25raGtXOXNodEZoSWphcnpMeVlQRm5NdG55QUlCNGZMWWhNSW5ycVd5bXFDSk15bGozcFVXU0l3dG1ZaNIBrAFBVV95cUxQUXlDdmplZlR3M1U2SHNoekprd0lzMnlWOUdWNDk4dFZTeWgwWUJldDdBbzVKcDhrdmtjY0RubU5WUmlmOURwcHZoN0kzNG1Lemt5NnlSQmdIR0J1c1hFLUhyOGd5ZXhESmt2cjNwTkstM3dXbXo1bmhsSTUzV2p6SVQ0NG12SVV1cm1oNE4waXFadGp5WEhiUkdqMy1ISDdvYzZqYlBmMEJpZmFO?oc=5"
       }
      ]
     }
@@ -200,78 +178,62 @@
    "title": "Indian politics",
    "items": [
     {
-     "headline": "Parliament's winter session ends with a dispute over conduct and productivity",
-     "summary": "The winter session of Parliament has ended, with official figures showing Lok Sabha productivity at 141 per cent and Rajya Sabha at 119 per cent.",
-     "detail": "The productivity figures, which go above 100 per cent when sittings run past their scheduled time, were released as the session closed. Parliamentary Affairs Minister Kiren Rijiju said Congress had disrespected parliamentary proceedings, while the opposition hit back. Shashi Tharoor separately called for longer sessions, and the government has passed a number of bills in recent weeks.",
-     "analysis": "Both sides frame the session differently, with the government stressing output and the opposition stressing the conduct of debates, so the record will be read in different ways.",
+     "headline": "Delimitation panel sparks row as Congress and Trinamool question appointments",
+     "summary": "The newly constituted delimitation panel, headed by former Supreme Court judge Satish Chandra Sharma, has drawn objections from opposition parties over its membership.",
+     "detail": "Congress and Mamata Banerjee's Trinamool Congress have questioned the appointments, including that of the Chief Election Commissioner Gyanesh Kumar as a member. BJP MP Sambit Patra has hit back at Rahul Gandhi over his remarks on the process, arguing that calling delimitation a fraud amounts to calling the Constitution and democracy a fraud. The BJP has also said past chief election commissioners have sat on similar panels. Delimitation is the process of redrawing constituency boundaries, which is a politically sensitive exercise because it changes how seats are allocated between states and regions.",
+     "analysis": "Both sides present the panel as constitutional, but its credibility and independence are the core of the dispute, and its work will shape the map for upcoming elections.",
      "sources": [
-      {
-       "name": "The Indian Express",
-       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOWhDcXBZZ3dFTFJDV3VYVTJpdUdMcUZPSDYtbUpkYllwSWg0eWhqeUxEOTh4NDlPZkFvQzZRV2RGdXZHLTVFcUVTRVl2WEloczlZNktSRG96a3NGRDY5X1RWUXF3Q0I3YkxEd1V0dkliUmpYMjY4SGZxYjNFaDI2eHNPdm0zQTVkNWxqX1huMjhkUHhITHR2VUMtOVNoNWlINU5HS0RR0gGsAUFVX3lxTE56OGc4Z2JHRG5pU3FvdmpBSlFGRmtNQjM0WHYyVTFKMG9XRnlxMjYwOTJKSXZERkJwSzJoa3p5UGppTzR5Y3ljendYR3lrMUR0ODhQR2w3ZlFfdWxFbnd0Nk1jV1J4MU5zRG5WbDlET0hhMXZ2QVZBRy1tWkE5QzhDSWx5ODBmdjZGdHY3SDNKR3Fvbk1ZSVdhTngzZ1h0TDY3T1VZU1lhcHhEckg?oc=5"
-      },
-      {
-       "name": "Hindustan Times",
-       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbEhtTjQ1XzFhTTViVkRyZGE2V2lzQ1NsQmtPeWVBT1VGbk5Td1B5aU91RHNYbk5WLUxnQ054SUJCWHZsRkdjV19YNEhRQTl3NjRPTkk3cW1SZXZZYnU1QTlfbUpNVDBsejFJRXNpbW1oN0VOUllyNnluaHhWSVBldTk3Ul9CVXpRWGNMbWVGSWZ6Znhweng4MU91X3ZuNl9YeE12X1Vvc2QybE9MMUxSeTF6Q1lEYzYzd2UtUTlDdlk2cEpVTDlFOGstb3I5d3E4OGZ1VC1YckhLUlVhOXow0gHkAUFVX3lxTFBFT3NkOUpGbHVQYkZ4amJyeXJlTWV6QWJad1ZWdGw0TzFzV0hXczRoQVJGeU1MLWVHSGM3LWRTcU9FSHN6Z0p3ZWEwM2ctRFZqaWNpSDJ6NzljNUl1eW9fRVZ2aVU0elpLSGZSbUI5R3hfRXYwY0l5QXFoaHBxbmpUckVmcEFibHI3ZEFwQWtFZzhieUFtME80d0pmOFRwLWJ3VGoxblV6cFNvMWJta0J4SnkzUnRFWVFHZU1IOWU4eWxfc05aMTFQT2pqaFA3RThUbWhncjJBeERDdXdfOG5ZM1BTcA?oc=5"
-      },
-      {
-       "name": "The Economic Times",
-       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOaHB2U25LaG5PRllRSXcyWXE5SmpYVkNORk8tWUJxS2VLUW9FSjhvNXdlcmxydHRyRXJNczhOaC0xWldBUE5qODVCeWdIa1dDS2RwOHM2eXFtQ0ZFYUNTTlhQeVJFYmp2bDlOZmJpTFdqcUFOZld5X1Y3SG1aeU0tZUZac3lFMlAzZ2swVW96VWttVlppTkRwVERkZmwySEdHQm5JRlBhREtwMC1Pbm5iSkwzd3c3LVpBbE5kak5XNmV4eUVjTFlKN3NmcWMzUkdVVFJ4MV9XczI2OWJTSHI0d3dRaErSAeoBQVVfeXFMTThNaGpldVRGd09DV0hOUjZEZTU0NWQ3QTRqd29ESGdRU0laalc1ak1nVlNVXzkxN2dHcTd6dXdKM2g4cUdGWkt3ZUMwbDEyRlBTYUp1OE1ROTJGeEcyc2VjZ1lmRzJxb2w4T1Y3Ykl4ZzdvZlktcHBMMzA5bDZsN3RSNDBVYnE3cUtUZ2R0aUZJaDZuZnp4alUyT2F3RjJtNkV2ODBZRjZSeXhNb2RzTTcwTkFFbE41akZqeW52cHVIeXM1Um5RNWlHcU1CTXNoajJzeE82dXc2eHdDUEE4Mmd5R1hCM204a3VB?oc=5"
-      }
-     ]
-    },
-    {
-     "headline": "BJP's donations fall 60 per cent but still far outpace Congress",
-     "summary": "Election Commission disclosures show the BJP received about Rs 2,400 crore in donations in 2025-26, down from the previous year, while Congress received about Rs 131 crore.",
-     "detail": "Reports say the BJP's donations fell about 60 per cent from Rs 6,125 crore, with the party taking about 72 per cent of reported political donations. Analysis from Hindustan Times notes that donations generally rise in national election years and fall in the years after. Other parties also saw inflows shrink after the Lok Sabha polls.",
-     "analysis": "The figures reflect the usual pattern of election-cycle funding, and the imbalance between the two main parties is likely to remain a campaign talking point.",
-     "sources": [
-      {
-       "name": "The Indian Express",
-       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZ2luRHFqZTBjZWJzSmkwZEU2SmFzZkplU2J6aTJIV3M3MnRwd0JOdndPZkRIM1Zra0haTlBCdkRyaGpCa19qSWdtY3pHUUxsOWItTHRvV2QtaEVEQ1Jnak1fOVpHM0k5UE9mWG9LX3F3ZUxocUNOb1o3aXJXTU9INW5JUzZ2bjQwdzlZZ192ZzZBdld1LUxpVGJWRWNGQ3J4bUhOQXkzUGktbENFSkdmckZFNVRwSHkwS2JFeUxuM1I3eEc0R2fSAcwBQVVfeXFMTjA3Y2ZUWVZoSWxsY1hzLUdqdzdMRXpPbUYzVVNET1pZZDRZR3cxLU1Db2Ztc05WNlF3ZVNFcE9IU2hHNXk0Z3JwUUJKOWVOWlpBV2htN3p1aGluc2RLRnZqTjVsNW5oTEZxeTNuUGxxZ1RMc2x1QktBb2NBbDdlSEVFdjZmME9FWU91YnZhdm9pYU9HREJHRXpHNDhXSWVxYXBXdVJpZUNIdGZrSE5NMkRCMkhiRzdoRFpFLTRuMFZJcW1nSHdwZ1pLemFx?oc=5"
-      },
-      {
-       "name": "Scroll.in",
-       "url": "https://scroll.in/article/1098108/bjp-cornered-72-of-political-donations-last-year-even-as-inflows-fell-by-60"
-      },
-      {
-       "name": "News18",
-       "url": "https://www.news18.com/india/from-rs-6125-crore-to-rs-2414-crore-bjps-political-donations-fall-60-yet-dwarf-congresss-rs-131-crore-ws-lrt-10489710.html"
-      },
-      {
-       "name": "Hindustan Times",
-       "url": "https://www.hindustantimes.com/india-news/bjp-draws-18x-of-cong-s-donations-above-20k-101798659310038.html"
-      }
-     ]
-    },
-    {
-     "headline": "Kharge's remarks on Hinduism trigger a political row",
-     "summary": "Congress president Mallikarjun Kharge's comments on 'misconceptions within Hinduism' have sparked a row, with the BJP accusing Congress of appeasement.",
-     "detail": "The BJP says the remarks attack the Hindu faith and reflect appeasement politics. Congress has defended its leaders and pushed back on the characterisation in several statements. The row sits within a wider argument over how the opposition addresses religious themes ahead of the 2027 state elections.",
-     "analysis": "Both sides see electoral benefit in the exchange, so the debate is likely to continue beyond the immediate remarks.",
-     "sources": [
-      {
-       "name": "The Statesman",
-       "url": "https://www.thestatesman.com/india/misconceptions-within-hinduism-kharges-remarks-trigger-political-row-bjp-accuses-congress-of-appeasement-politics-1503680379.html"
-      },
       {
        "name": "ThePrint",
-       "url": "https://theprint.in/politics/mysuru-constable-suspended-singing-hanuman-songs-hanuman-jayanti/3140252/"
+       "url": "https://theprint.in/politics/delimitation-panel-sparks-political-storm-oppn-cries-foul-over-bjp-govts-picks-questions-credibility/3141140/"
+      },
+      {
+       "name": "ANI News",
+       "url": "https://www.aninews.in/news/national/politics/8220to-call-delimitation-a-fraud-is-to-call-constitution-and-democracy-a-fraud8221-bjps-sambit-patra-hits-back-at-rahul-gandhi20261231182606/"
+      },
+      {
+       "name": "The Indian Express",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVkl6eGlacXVjbDdVbC1YejNONFFwRnctTmhiZWRaT1lSTHBRR0FYWTgyalJqZ1IwSHFwV3AyOEk1bnBWNVljRkFwelNwaGxHeHdMYVR6X1h6bXNqYmtpcnJWMjExNjU2RWtVTkJERF9HTEdTcWluOHpBdVFZMEktQk1acWNIeE1xSW45eXNNVkxodXpJdWcxNmM5NE5jRW5qc01YLThaSGlxRTFTVkJjb1RmSUIzd9IBvAFBVV95cUxOTWRkVEw2dkJVaHl1akk2UGY0VVhzUXlrRVhEY3pfbTF0R1JGWVAxaWFvSmlWSTFpTTZUTU9TSDdjdHV6eENFNTVnX3oyRDhwQ25xTWN6Q2N0bldsaGpIRXUxWTRXRzlTX2xoelFPN0x2TlhCMTIwMUxDbHRoWGs3SllaZkxPVDJhUTIyR3ZYc1hzZElvbEhxZDBacXpNMWF2SEhqdVlobndtTnR4Z3lkbXlVRE03enB4QUtldg?oc=5"
+      },
+      {
+       "name": "ET Government",
+       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQTGpEYm9teWJiTFJxNnlERV84c201Rkt6ZkRtV3RmRGFzNDFkT18xSGJzam40d0FXRFE1ckpaRzlvaUFkRmFpNWFBTUMtODNOZDNoZnhhNWw1Q2dHeF8yRlgySVF4M1NYQWRtLThpUHZtRzJjd2tZdzh0aWxIelZ0Vk5TZnFlcjV2VTcyLXZpc2NDV2tmNlotRDMwTGxrMjlXbHJvMnp5ajg3clBMWE4xXzhEcWV2aHdHYldEdjlNQk1GcDRpbmRlbW1ZVUhuZTNJTlhQZTRkWEVpbE84WnMzQjluSlpuZEFmakZORlkxWjbSAfYBQVVfeXFMT2kzRkFDdVRPYzhnM2pTU3ppYmdXZVVaRVhQR19aY0Jhem4ybVdrLUFBMGhuMEg2NG00ZWpTMnJvOGFPdDZ4Qk40aVlRazQyR2FzWmN1RnJra1p0SWkxd3lHbEN1UG1jQmhMbEctVUtTR2hnSmlvTHpIbFFMSU1jdHZBUEVtcmNuYW5MMWRQOGFWeExQU3JkUm44Zjc4X1BHaDV3dnlrSlFjQWw5WGd5blNxa0U2bXN4SGIxV3FYMFFVUlpTWE5abTM5YU4tT3dCNkZsNFpqdXQ5RU5oWkZ3TlZoQnN3cE53RU9VMjJBakZZbUlDQ2ZB?oc=5"
       }
      ]
     },
     {
-     "headline": "Election Commission reviews Punjab poll preparedness in Chandigarh",
-     "summary": "The Election Commission has completed a two-day review of poll readiness in Punjab, held in Chandigarh.",
-     "detail": "The visit was aimed at checking preparations ahead of the coming Punjab assembly elections, including arrangements that the commission reviews before major state polls. Such reviews typically cover electoral rolls, security, staffing and voter facilities. The commission has also been in the news this week over its role in the new Delimitation Commission.",
-     "analysis": "Routine pre-poll reviews are a signal of the election calendar moving forward, and the commission's workload is growing with several polls and the redrawing of boundaries.",
+     "headline": "Centre notifies new chief justices for five High Courts",
+     "summary": "President Droupadi Murmu has appointed chief justices for five High Courts, with the Centre notifying the appointments at the end of December.",
+     "detail": "Appointments of High Court chief justices are made by the President on the recommendation of the Supreme Court Collegium, and the government formally notifies them. Bar and Bench has also reviewed how the Supreme Court Collegium performed under Chief Justice Surya Kant in 2026. Such appointments regularly draw attention to the balance between the judiciary's recommendations and the executive's role in the process.",
+     "analysis": "Watch whether the new appointments follow the Collegium's recommendations closely, as that is a recurring point of debate between the courts and the government.",
      "sources": [
       {
-       "name": "Goa Chronicle",
-       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcnY2YnpDZUlvM3pxT0k2bk1HckF1d0VWenpGOWs0WHYyNDA0eHByX1BCQm5CdTltRXV4ZXFnZ1g2eXl2VzFyYXlTUXMzeFpiU0FjTS1JYURtQ3gtc1dCTDRfQkxqcXh6SXMwLTFRM1NJa3NXWFRqYmtLQ3VSZVlvcGc5WG9uUm4tYjJhcFYwMzNaTXh5TEpn?oc=5"
+       "name": "Manorama Yearbook",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRFlWeFMxUGt4cU9XUVcxS0dRVWlSR3hXQy1ZWU83RHkwZXVQR1ZDVVVQOG9ZOTBpU3hHVlNELVk3dWl1djZjTmRlTy03dlZEbWxNUXV3R1pjX1gwQlBMTEpsRUhpMS12T0ZmZ3JBUHJCRGttTzZqWC1vNlpEZ2V4U3U3NlJWUDhxUTIwTW40ajFnSkxjNW9vV1VNVlROdXAyQmMxMjBTWVNQUGFDZ1FGSmt3?oc=5"
       },
       {
+       "name": "Live Law",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONmZxMWFpN3diM09oWXlhcFFrN2hSV05NanBLekRwQ0FBWXVyOGFzZ0ktRHItMFVzVGlmQnVXc0xPdWpYS1Y0WUpReVFEVGtqMy11ajNzVVY4R1V2aGUzNVhOYWMxTllmczVGQjd0T3R1YU94UnhBOHUxVGg4S1RxUDZKRkh4aWtQY0RuTXVEM2VLV0NuaE11Ym9mVmV2dk1yTHc1VC12SnZRLUZs0gGyAUFVX3lxTE0ybGoyVF9iUG1NMXhUN3J6OFl3UU00TFBKeVZ4QUdkMFE4a2FQY2tSMWJNNk9QS0c4Z2Y1MkdVQ0VpNFdiYkQ1ZTNodG1VTjFlT3NIMWlueV9tdkxwblY0UWhvbWxwSy1OUV9NNHdHNXd0eFRBUkpCbGN0OFZnRGN3WF9EdXB0UHZkeUJHdGxVbHNCRDFJblM4YlZoNzNqWElJYjVPb2N6dE95QXJBWVhJU3c?oc=5"
+      },
+      {
+       "name": "Bar and Bench",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQY2NKWGM1cmVnXzJFcy1rdkFyOWxubE9uSWZ5OG95OXNJSC1QM3hvRVBTVkZSNEpZbDJIRlJiX3U0aFd5bnp2eHp0amRxX0ZvNkJ0YlRwT1R5eVdnaXFtUFNQeEw5Qy1qekc0bmdnODlFMmNUSWQzRkprbW9jTFRJbFVHUjVjcGwycUNKc245WFFPa2dCaERtMFB2aTdtQ2ptRDYtVkszVDhzaDdG0gG6AUFVX3lxTFBVS3JvS3NiZi1kbGFIN3lLTHgyd1hXUWxEWUxvNjNsckxmV1N1Yk4yZUZ6cUxVaEg5eE5TbFFFNG9RUk5VMVFGSUJkRWxFMk5xcG52S2pvaVhYNjhNZFc1ZkRLYUd1a2Vtd2RhOS1pZm43YjJKZm5ZOVdDNDc5X09CR3p2ZFQ4ZjQ1b29JOW9VQUhUemxadXluV01RaE03SXViWVljQUIxeFU3ZEl1YlZSZFNwWldoLUpBdw?oc=5"
+      }
+     ]
+    },
+    {
+     "headline": "Parliament passes Railways (Amendment) Bill, 2026",
+     "summary": "Parliament has passed the Railways (Amendment) Bill, 2026, as the winter session closed.",
+     "detail": "The headlines confirm passage of the bill but do not give full details of its provisions. Separately, the Micro, Small and Medium Enterprises Development (Amendment) Bill, 2026 has been listed in official records. Parliament's winter session has already ended amid a dispute over conduct and productivity, so the bills were passed in the final stretch of the session.",
+     "analysis": "The full text of the railways changes will be important for rail operators, passengers and states, and is worth reading once published.",
+     "sources": [
+      {
        "name": "News On AIR",
-       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQajI1NEpaaFoxRTZuaUo2NVJDckNQSnVMXzJDSTVkb0NmbkljSkhZQklPdzNQNHVzNGdldmotb0tUTy1fSHJ0Zm90Sm8weU9YUlIyNXpyNy1DaEExYUJqaGtWR0FMT0JNamZ0U05ScHVXcnRHa3E5S0IzTWg3ZW5XbUt4V1g4VTFGaW9vcERSTExLRExGMThCdE5NYWJkYVAweDZ3SFJDQ2tJV3FvZEZnWWx3?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5FejZMZzRneFdWTTJ1Z2NzdFptdFZhejEtNWJXeUtJTU5Uc2M4QXdBcHVFcmJ3X2dybl9WX05YVFBwakEtSE95VXNoTXh4UTg5LVVWV3JISWlqQVl2bFE0VGFxNVFjeDRDTV8zX2lMSU5IZlM0VFJUMFNuUV8?oc=5"
+      },
+      {
+       "name": "pib.gov.in",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9oVzRsb3BoVzVPWms1TTJWbksxWGdrcHppcE9MMWhvMy1JYlRrMGs2UEhlRmgwZ1U5MnpRNWZaLTAzRFVqYWNoeXdjX3U2NUp2MDI1X3NNOUlmdDNPMVhwTnJheHg?oc=5"
       }
      ]
     }
@@ -282,54 +244,58 @@
    "title": "Kerala",
    "items": [
     {
-     "headline": "ED attaches Rs 26.95 crore in assets of 14 Malayalis in Qatar bank fraud case",
-     "summary": "The Enforcement Directorate has attached assets worth Rs 26.95 crore belonging to 14 Malayalis in a Qatar bank fraud case.",
-     "detail": "Attachment is a provisional step under money-laundering law that freezes property while the investigation proceeds. The case involves Malayali individuals connected to a bank fraud in Qatar, which matters for the large Kerala community working and investing in the Gulf. The headlines do not give further details on charges or the next court dates.",
-     "analysis": "Cases like this are closely followed by families of Gulf-based workers, and the outcome will depend on how the investigation and any trial proceed.",
+     "headline": "UDF government says it will complete its five-year term; Congress coordination committee faces headwinds",
+     "summary": "A minister says the UDF government led by chief minister VD Satheesan will complete its five-year term, while an AICC-appointed coordination committee faces resistance within the party.",
+     "detail": "Minister K Muraleedharan has said the government will serve its full term. However, reports describe a strong headwind facing the government-party coordination committee appointed by the All India Congress Committee, and a factional feud has intensified within the Kerala Congress over the panel. Coordination committees are meant to align the government and party, so disputes over them often reflect wider rivalries within the ruling party.",
+     "analysis": "Whether the coordination committee settles the factional disputes will show how stable the government's internal support is over the coming months.",
      "sources": [
       {
-       "name": "Mathrubhumi English",
-       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdzhZZ2dnVTRibEVTMHJZa2FBcnc1S092cmVzOFgyaWNyMXVjSTRIQU9weVdoMFA3Uk9rS01BZTVSTVlSMGFpMnFBS3BFbEJ2SDhqTWdMQTY4ZjQ0bnd0MWIxVVotQnVfQUpBc1U0Z0FVbVViZHZZTHFvYnh0OW1LYkpUbUU3YUpzN21GR0kzMnFJQjZMRTJvakxhd2dRNEZEZUVraDM5VlozTmpRR04zTC11Um1TbUNmV2k4MFR4b2p2VVYy0gHKAUFVX3lxTFBJSjNKcjQ3dzI3RGlYOFdvc3hsb0tYd3NycEVObm1paG1EYUhkWWNtYlNqQnd2ZmVoLWNLTlZEOGJjRUhVRzJVeDlFUEYtU29oWUJaLUoyRk85ZmtOMnF3VEZucTJHRHM3R2hhaWh5SXJGS2k1VWJjcXBVajJQRmZDU3RRREdjaEV5TkJSTFVtTEYyY1NvQ1FHSDRtVHB1Y2VoQ1FBb1p6ejd1NHVoLXhVdzRHcmJkcTZsVkRERU5QY3IyY2UzTFB4OWc?oc=5"
-      }
-     ]
-    },
-    {
-     "headline": "Revenue survey of AKG Study Centre land and Kochi Metro's IT City link cleared",
-     "summary": "Revenue officials have begun a survey of land linked to the AKG Study Centre, while Kochi Metro has cleared land acquisition hurdles for a route toward the IT City.",
-     "detail": "The AKG Study Centre land survey is part of a state review of property linked to a public institution, and the headlines do not describe the outcome. Separately, Kochi Metro reports that land acquisition has been cleared and that the Palarivattom and Padamughal issues have been resolved, bringing its extension toward the IT City closer to construction. Such metro extensions are usually a long process with several approvals.",
-     "analysis": "Land and clearance issues are often the biggest delay in Kerala infrastructure, so the Kochi Metro progress is a practical sign of movement on a long-running project.",
-     "sources": [
-      {
-       "name": "The New Indian Express",
-       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUnFyN1g5YnE4OFhBa2lJTU9kY0ZsN3pSWFpOM1l4WkluQzBpR0d6VFV6U3YzYlZGS1J4WjhKN2JvbVU0MUsxYnNSVHpOUHVxamVVUmNZRmplOUg1MGpkZWhDTjhWa3NON2ZLamxjU19jTU9rZWRpN0g4NVZwNzdwVEN1OS1vaTd2WnBuS0M1cjB2NzdqbjBiNGQtLURPMThwNUpCdHlwNmpxS0w0ZGNyVDgyd9IBwAFBVV95cUxORjYzNGdBSVhfTy1XSmFTRjVnVjZ6aTk2WktQOVRrTVhKWHhJN3g1SGVjUXB3YWVicWFDVG9qLTllOXluYjRaazZBMElTdFZlU1FOR2dtYTZ1czhOUXh0dGJyeXo1dHg4d1J0elp4TC1keGZFdWsyOFZLM1JhcHRhcGo3eHZPM0I1akRZVUFFUm56RzNvZDdxM3JPd0FvejJVUmdqY2Q1YjRVX19VR3d0RlQzejVqSnBYTzFMUUtUc3g?oc=5"
+       "name": "Hindustan Times",
+       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNY3IxSXU4N0hYM29oWGgxbjY3VU1HUTVoQUNmcXVfZHZZQWxKcTVRRlZ2MFlzSzNPLVNKOC0tb3pXQllxNTZZZTY2eGdkMnFfcUxWX3pXRFctTmh3TlZmWVR2TGFGN1RNSUN1M3ViUzJ2VlpRZUxNOF9YVURCakdVZmt0ZzF4cUV6amNRWTRJdXFaejZSMHd5R0h6ZUk1NlJ5ZExKMHZWX3FwOG4yVG40Rm1MZ1pxUW1FV2xweXAwVktQYWVOUm9rSGJqT0l4VnJXeERkczRQQmhJYWc5dVFwLW9qSnlrWnfSAewBQVVfeXFMT3lMLV9lVkxQZGdfQWZGZkNheHlvb3VLbjVkakFZMWVkbHg0cDBFeVNPVXNNSWR2SVluV2ZnRnhjX05QZnV2ZjZPNGNCb3hObUJiNXMzMkRIREFlNUNCcmNGQW5ya29mdkpLejVrOE5MX25QaTBJUHlNMHBuQ3d6YnowSzhpcUwyY2tqUHp5NV82TGlQZERlaUtzTWFkVFRwdzJoTXcxck1JaHZlYjlDSkxuMm8tTHhzVEd2cDMxMTBBX3o5LXg4UWZEamVDTEFLTVhnZUpqTm5fVHgwWGxTYW5hcllLdkFlek1wN0U?oc=5"
       },
       {
-       "name": "Mathrubhumi English",
-       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxONE4wMnJfTHNEdHlnQmVXZEFmZHJTZWNuX1ZEenlqQzNFR3pxLUR2OFJwTUNQSkV1YmhqclJ5NGtmcnZuUV9ua0tyM2lZa0l1SUwtM0JxREtJT2ZpVER3ZFI4WnpDWnBGR3ZJYmZtNU55X2FxaVo1SnpoQWJxTFNLakFoM1lJV1N6aTBybzNzU0tyME8wcTh2NVNxX1g4N1J6bWY4UlMwSWI0WjZwYmVxZFdEMU1FVXl5blJxcWxwNWF0ZXQ0SXBMck1hSWg2Ri1URTVBajN3dThrR09DcXlObndxNF9Oam02QThmY0xR0gHzAUFVX3lxTE5raUlDdjlJT29IUzkyMi1QTVN3SFRQaWltUk9OQkFkRzJlcWl4Yy1DMkdxTjQxeHRiVllPdnNYOEp0MDlMbnh2eUdPbUJHTC1ZT2s3dVQ3N1RyaUNZMXRGSnlCa3RJZWVKX1U3YUZUZ3BmakxrMk9FalNaeTNtVm9JMmJXeWFWNVVqdXhqd2QydGJEZjJ4YVp4Wm9CYjlOMThmWlkzZmNDazZvcWNnUVlMeFpMbE4wRHJuenhqTERzTjJvWkFjcjd6dlUwalBWbU51QWxIc1hnanpQY3pQVWl6ekR1Sldtal8wTDJXc3Rmc2tJSQ?oc=5"
+       "name": "The Hindu",
+       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQY3d5TlJMb0ViTGNRSkxPa0NUZEgzWHNaS0Y2OWF4Rk5hSjJiM09pcGx3c1lldXlUY0F3ZVZCVmJtMUZlM3dha3JfWWlxVFBYOXVDRTdjM3k1OURzei1iUTE4Wkx1TXl4dzBNUVc1QU9tMnQ0NHV3TmU2eFFsTm9OcmctdUlrQzkwcGlhcExCbHJpSk02RXpfUWZodG5tb1BybmxvVkM5bWpxV0lJeFktWW5ldnZDdU5wZGxLdjVtQ19aWE41alpzX1VWYUFrX1E5bFh4bUhoNi1la0hZMm1lTU9LVFZuX3F2aFHSAfABQVVfeXFMTzN0ajNTRjdJa1V1dGFpMG8tVlB2WW1BeFo3TGg4MHlZRXBsWjJpb042WHc2WHAyWkV2TFhxeDFkek84WG10RHVGS3UzUUJtcUVCVXpXVVVRV0R6R2lHbEJZeVdEWWRZekt6cldNcHcwUktwcGpiTXp3Wm85dldjVm9iY3cwZElkMGIwZ0VpSWRYbjlXaUx3dlFjeFEtODFvZ1VRNTU2ZE1MYW5UNFZTMm5hNFZfTHRHaloya1FwM3BaS0QtdkdJZDlHV29WYmVOSWtLdm45TEhZWVVaanBvSTREUXZkSlNkRld0MG42WjJh?oc=5"
+      },
+      {
+       "name": "Hindusthan Samachar English",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMGM2cnpYNjk1S2tGT3NXUWRsOVRkNWJQZUd4dXZyYVlwRVowUHM3SGl0RFAwejRZS1pWUm5peHhvMHh4cHdzeEg4UUZGWmdrRWhQZGNsZFhNY19uRUx6VkpxUlBrcXhYd2FyajNtX0liOTJZQndoVktZTC1aR09LY19ZVHZNTTE1SUVEMTVn?oc=5"
       }
      ]
     },
     {
-     "headline": "Mandatory deep-sea fishing pass from New Year worries Kerala fishermen",
-     "summary": "A deep-sea fishing pass has become mandatory from the New Year, and fishermen in Kerala say it could hit their livelihoods.",
-     "detail": "Fishermen's groups have raised concerns about the cost and process of obtaining the pass, which is required for deep-sea fishing from January 1. Supporters of the rule say it helps with safety and regulation of fishing activity, while fishing communities say it may be hard for small boat operators to comply quickly. The headlines do not describe any relief or exemptions.",
-     "analysis": "The real impact will depend on how easily the pass can be obtained and whether the government offers transition time or support to small operators.",
+     "headline": "Northeast monsoon deficit reaches 27% as December becomes the hottest on record",
+     "summary": "Kerala is facing a severe dry spell, with the northeast monsoon deficit at 27% and December recorded as the hottest on record.",
+     "detail": "The northeast monsoon is an important source of rain for parts of southern India in the last months of the year. A deficit of this size affects farming, drinking water supply and reservoir levels. Reports link the unusual heat to the broader climate pattern of the past year, which has included a strong El Nino.",
+     "analysis": "The next few weeks of rainfall, and how water authorities manage reservoirs and supply, will determine whether the dry spell becomes a larger water or farm problem.",
      "sources": [
       {
        "name": "Onmanorama",
-       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPN0w3Umo1dngtcUhwTEt3SUg5S1RiYmY2Nmk0MWJmUGUxMnVYOE5EdVZZcWExZk85V3k5SkFDTERLN2dCdW9hMnpiNjFXUV9vSVNKZzJFWGdpelpCTTRUdHVXNFJ4bkMwTVFGeUxIRldsaXdJa09mLWVvTXpGMDdsTlBMMzBqMkxUOTQ5NlpwVUJZMjdfNVpRcy1IRm1WNlJP?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbE9aWlIxTjFIUVhLRV9QTC1mMEwwV0NCdzhjazJDWEdyb205Yy1BMFJ0ZktpLXJPSkwtaUVFeU1scjk3T0U3UUtZLWFWRGN2c01LSlVxQ1VuQWp5MVhfcEpHVFJLNm1kNFpkaGVwalpFVDlPX0FDU3lpV2ZnbGtWa2tGN08xS1NpQ0dlSDBGZjBSQmZja2ktV0Z6SXc?oc=5"
       }
      ]
     },
     {
-     "headline": "Prohibitory orders in parts of Kozhikode after political clashes",
-     "summary": "Prohibitory orders have been imposed in parts of Kozhikode following political clashes.",
-     "detail": "Prohibitory orders are a legal tool that bars gatherings in an area to prevent violence, and they are usually temporary. The headlines do not name the parties involved or give details of the incidents. Kerala has seen periodic political clashes, and authorities typically review such orders as the situation calms.",
-     "analysis": "The orders are a preventive step, and their duration and any further incidents will determine how serious the situation becomes.",
+     "headline": "Bird flu confirmed at Kozhikode poultry farm; 12,435 birds to be culled from January 1",
+     "summary": "Bird flu has been confirmed at a poultry farm in Kozhikode, and 12,435 birds are to be culled starting January 1.",
+     "detail": "Culling is the standard method used to stop the spread of highly contagious avian influenza in poultry. Affected farmers typically receive compensation under animal health rules, though the reports do not give details of the scheme here. Authorities usually restrict the movement of poultry and products in the area around an outbreak.",
+     "analysis": "The key things to watch are whether the infection spreads to nearby farms and whether movement restrictions are extended.",
      "sources": [
       {
-       "name": "The Hindu",
-       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdnV6Q0ktN1ZTbGtKMDc3ekJwZmR3WmJkSE8tRlZLN2Nxay16ZThqM3pKOUpwcFpVV1lvZmxqNlFJVXFKS25rQnc0VG5Ebk9nSlJGdUdvY1p1aklsSk5OdnRCWG5Vdmcyb1RRSU1vQ1hzYXZ4M2tJRG9DZ0c1OXhMcEQ2ZDctLVRySTN2VERFUkdiLTZydUJWVXAwV1k3NUZTZVQ4TmkwYklBc1phY1dLQUlhR2tJUVBnQmwzclNMMjhSRGNDUGw4elZRX2JSNFI4b2FBdnF4VGttT2JhUGtGb9IB5wFBVV95cUxNdVpfVWs3cVgzYnByWGV5cl9IM043QXRlMDlLYzhWT1gyMklRc1ctUWk0eG13Z21oRlA2d1pCZ2t4U3dxV2RTS2RvOGFnNU5xWi1KZmRscWdDM3drUEdwUzBxbzJUWU9DMmZGZ0xHanhneVB5N1BqTTVyeVdPU3VaRDZ3YmdOZWdIb1RTYy1ScmI5TzFKNUx2SWVLaDZkWkhMY0FlYmYxVmtLUzlkR19xYnpndDhlVWV5Ymw1Y1VTM3RWMW0zYV85b0tnWUxxcFlETzNJMkVjS3pCbXctdndyU2pYTm53eVU?oc=5"
+       "name": "Hindusthan Samachar English",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRXBWSGYxdTUtcmpWUW9MVUxJMG9XUlF2X3d0bFIwenBsVGlDYkVWSnh0czNzb0R5ako2bjFNR3FNNTBTc2hFUEtKZjJxU3Uzd1J2NVl1UDJYOVd3WmNOT01EZlR2Z3FaU09QdFlDbHVYVm1JY04zUGZINUd5cDJHVnR0a2FlMmRVcGozVkdBNkQ?oc=5"
+      }
+     ]
+    },
+    {
+     "headline": "Government schools lose 1,171 teaching posts as student numbers fall",
+     "summary": "Kerala's government schools have lost 1,171 teaching posts as the number of students has fallen.",
+     "detail": "Teaching posts in government schools are usually linked to enrolment, so a fall in students can lead to fewer posts being sanctioned. Falling enrolment is a long-running concern in Kerala, where the number of children has declined and many families have moved to private or aided schools. The change affects teachers' job security and how schools are staffed across the state.",
+     "analysis": "The balance between sustaining quality in government schools and adjusting staffing to fewer students will be a key question for the education department in the year ahead.",
+     "sources": [
+      {
+       "name": "Madhyamam",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeDFPbXdlRDVuMXgxdmF5R193NXNIb2NQZHhjLTFzZ21BTWZCcl9MY3dnR0JENEg5SDBpTWdmMzdrN2t3MEdqRy1acWtwTWkwSWRMYnU0UU1pNDFITDhxaWpwM3Fia3V2MTgwTjVqWWdEdlpXbFhiVlkzZHR5Y0FxWmZoZDRoWVdyMUhvZTNkZGhUM2FxMU81UFVPeUhYdkcyYl9uenI5WGzSAa4BQVVfeXFMTmxTNGFTNW9DUHR6NDlLX2dsOC15Q1pNLW05MHhzeFVhNjY1TTY3OWRxODczZTRuZFFJS0FFWVR3ZnJfQ3pQR0czNEJxOWFRaWZrYkl6VUpEVlc1NG83cl9KQ3BlNjAwdjdWbDkyQXVuV00yX1NGQnJEbHRMZFZUdXQzLXg1WllKUzNiSVJZcnFidmw0QlBwbzFvbEhuQ0ctUGpaV2hfTWdEclZoWnln?oc=5"
       }
      ]
     }
@@ -340,54 +306,70 @@
    "title": "Andaman & Nicobar · Environment",
    "items": [
     {
-     "headline": "NGT clears Great Nicobar port, as the wider project draws scrutiny",
-     "summary": "The National Green Tribunal has cleared the Great Nicobar port as part of a year of environmental decisions, and the wider project remains under debate.",
-     "detail": "The Great Nicobar Development Project centres on an international container transhipment port at Galathea Bay, along with an airport and power infrastructure. Its environmental and tribal rights impacts have been disputed, and the Shompen and Nicobarese communities are central to the debate. Reports also note that MP Bishnu Pada Ray has asked for strict compliance with land acquisition law before a rehabilitation committee meets.",
-     "analysis": "Clearance removes one legal hurdle, but land, tribal consent and forest questions remain, so the project's timeline will depend on those.",
+     "headline": "Jairam Ramesh asks why the Great Nicobar port's cost doubled in nine months",
+     "summary": "Congress MP Jairam Ramesh has written to Shipping Minister Sarbananda Sonowal asking why the estimated cost of the Galathea Bay port in Great Nicobar doubled in nine months.",
+     "detail": "Ramesh, a former environment minister, has questioned the jump in estimated cost for the proposed international container transshipment port at Galathea Bay. The Tribune reports a rise described as Rs 58,000 crore. The government has not been quoted in these headlines responding to this specific question, though earlier reports record that the National Green Tribunal has cleared the port. The wider Great Nicobar project has drawn scrutiny over its environmental and tribal impacts.",
+     "analysis": "The government's written reply on the cost rise will be important for the transparency debate around one of the country's largest island infrastructure projects.",
      "sources": [
       {
-       "name": "ThePrint",
-       "url": "https://theprint.in/india/ngt-2026-great-nicobar-port-cleared-stadiums-pulled-up-new-air-pollutants-on-radar/3140759/"
+       "name": "The Hindu",
+       "url": "https://www.thehindu.com/news/national/andaman-and-nicobar-islands/how-did-nicobar-port-cost-double-in-nine-months-jairam-ramesh-asks-minister/article71877027.ece"
       },
       {
-       "name": "ANDAMAN SHEEKHA",
-       "url": "https://andamansheekha.com/158937/"
+       "name": "The Indian Express",
+       "url": "https://indianexpress.com/article/india/great-nicobar-galathea-bay-port-project-cost-jairam-ramesh-questions-centre-11028574/"
       },
       {
-       "name": "GK Today",
-       "url": "https://www.gktoday.in/great-nicobar-development-project-and-tribal-rights/"
+       "name": "The Tribune",
+       "url": "https://www.tribuneindia.com/news/india/58k-cr-hike-in-port-cost-questioned/amp/?utm=relatedarticles"
       }
      ]
     },
     {
-     "headline": "Adani Group rejects Congress claim over 1.5 lakh acres of Adivasi land",
-     "summary": "The Adani Group has rejected a Congress claim that 1.5 lakh acres of Adivasi land were gifted to it, releasing project-wise details.",
-     "detail": "The Congress allegation was raised in the context of the Great Nicobar and Vadhvan projects, and the company says the claim is a serious misrepresentation of facts. Adani has released ownership and acquisition details for 44 projects to support its position. The dispute over tribal land is part of a wider debate about how large infrastructure projects affect indigenous communities.",
-     "analysis": "Both the company's documents and the opposition's claims will need to be checked against land records, which is where the real answer lies.",
+     "headline": "Concerns over displacement of Shompen and other tribal groups in Great Nicobar project",
+     "summary": "Reports say the administration is preparing to relocate tribal groups in connection with the Great Nicobar project, and activists have demanded that Chingen island be left out.",
+     "detail": "Malayalam and national outlets report that the project could displace tribal communities, including the Shompen, and a debate has followed in Parliament over how tribal rights are framed. Deccan Herald has argued that tribal rights have been lost in semantic arguments in Parliament. The Shompen are a particularly vulnerable group, and their protection is a legal and ethical issue for any development on the islands. Government officials have generally said that safeguards are in place, while critics say they are not adequate.",
+     "analysis": "Clarity on any relocation plans and on the legal protections for the Shompen will be central to how courts and civil society judge the project.",
      "sources": [
       {
-       "name": "https://www.newsage.in/",
-       "url": "https://www.newsage.in/adani-group-adivasi-land-allegations-congress-response/"
+       "name": "Mathrubhumi",
+       "url": "https://www.mathrubhumi.com/environment/news/great-nicobar-project-shompen-tribes-displacement-yxxml6bj"
       },
       {
        "name": "Deccan Herald",
-       "url": "https://www.deccanherald.com/business/companies/adani-group-rejects-congress-partys-charges-of-15-lakh-acres-of-adivasi-land-gifted-to-it-issues-clarification-on-projects-4272774"
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNUMxOWpsU0RLYUM3bkJRaHhwWnN6dlRpa2dzOFdLYVJnZ2RXSXVSQVI1aDVVUm1XX0dUSlFCTHZSeTh5aHIwWnBvczNmWEEzTGRmTURvMjdEeEhHaHVUY1dnbG0wSF9vc2lEamFFeEZKQUdmS0NObWhJY2RPWXJxZmJRZHpJUU5ZYkdaNWh1TDAxWlM3WDNRUlQ2UjZIWGNTS2c?oc=5"
       }
      ]
     },
     {
-     "headline": "UN chief warns climate crisis is outrunning efforts ahead of COP31",
-     "summary": "The UN Secretary-General has warned that the climate crisis is 'outrunning us' as the world prepares for the COP31 climate summit.",
-     "detail": "COP is the annual UN climate summit where countries review progress on emissions and adaptation. The warning comes after a year marked by extreme weather events in several regions, which is one reason many countries are being pushed toward stronger commitments. India has also highlighted climate justice in the lead-up to the summit.",
-     "analysis": "The gap between pledges and observed warming is the central issue that COP31 will have to address.",
+     "headline": "India's cheetah numbers rise to 63 and Ramsar wetland sites cross 100",
+     "summary": "India has reported a cheetah population of 63 and more than 100 Ramsar wetland sites.",
+     "detail": "Cheetahs were reintroduced into India from Africa in recent years, and the rising count is being presented as progress in a long-running conservation project. Ramsar sites are wetlands recognised under the international convention for their ecological importance. Each new site brings some protection and reporting obligations, though effective management remains the real test.",
+     "analysis": "The more useful measure will be whether cheetah numbers and wetland health keep improving over time, not just the headline totals.",
      "sources": [
       {
-       "name": "DD News",
-       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZ2pELVhfbXYzeEJHaDZTbXhsR2lmUmxzUjUzdXpkaHR6eDBoREtBOGpKWXFmbWp3alhVUWNyMVNMeENMZDF6Mi1XYS1kcUpfSVR4dDNkSmZqUE9FR1ZoY2otam1xVmh3RkVzQ1E2eHZ0Z2tvNTVkSzUzMk5JTEFXdlNXVmM?oc=5"
+       "name": "NKTV",
+       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQa1hMdUlYVzVDWG9yN2kteGRodGZoM3ROZ2JyaklBcl81NXh2aUpnTU5vc0c0MzJ5UVRTVG8zdHNNakpGT3JqODk1VFpZREtnVjRXWnpJZEpiV3JlRERJNFpDMEdTSWptYTVNa2RZOE5VQ1Z4bkczNzRrSWlhYjRFeXRfT19CZzFrZF9pNmUzaF9oeHpoSl9YeU9WeVNicGxWNFhpLXU3eWZjOW04MzBTZzNKLVp0UWtWQy04NlRyNjE?oc=5"
+      }
+     ]
+    },
+    {
+     "headline": "Climate change influenced 19 extreme weather events in 2026, after a super El Nino year",
+     "summary": "Researchers say climate change influenced 19 extreme weather events in 2026, a year that also saw a strong El Nino.",
+     "detail": "Down To Earth has recapped the year's biggest weather stories, which were shaped by a super El Nino that affected rainfall and temperatures across several regions. Indian farmers have been reported to be facing severe losses after El Nino damaged crops. Attribution studies of this kind estimate how much human-caused warming made specific events more likely or more severe. Climate talks ahead of COP31 are expected to focus on whether countries are keeping pace with these risks.",
+     "analysis": "Attribution counts are useful for showing trends, but the real policy question is whether adaptation and funding for farmers and cities are scaling up fast enough.",
+     "sources": [
+      {
+       "name": "Sustainability Online",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVHJWUUVha1V5TVcwdjRoSG5zeEx6UE1WajZMa19JOFBRUTU2M2FEa2psaGFoTHhEMzFxVFRvUFJxelladXZNekRTYms2YWYtUlNibUo4UmpmcjgzLTNvOWJKbVhHM3JiRTYzbmZMUVVNSWk5anlEOUxtTm1CVEhTd0lfNzBkeXdjb204M0Z4a3pIbTRHNmpuTWZibmpuY0U1bWJqdjM5elM3clRFOGRZX3E4NkZRQQ?oc=5"
       },
       {
-       "name": "DD News",
-       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbzE4WWpRN0xReDZRbURBRGtzenJxMVg3Smd2el9LUFotNVFqYkptcmdOal9rSnllemFTV0xNNmdvdDFBeG53T3VoV0djUVFzRUV4UnBpVXBNaVlXaFFFc282d28zbk5rU2hYS1YzLUZPbGhBMTFyQ3JIMi1yNWowUkRFSGdjeHpCenZNQlA5Y1RTYjdOTllLRFlZTHVCel9YQi1TNDVVUzNyT3J3X2VuUE1YRE1FMFk?oc=5"
+       "name": "Down To Earth",
+       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQWN4X0kzSGc0eXJ5NHhrRzNHcld2M3VjYVRON3J3bFM5VzZCamlqUExwOG1uZ2VRemdxN2M4UlZRd2tHZkhXWnM4WE9FcWpHQTV3VTNTaTZaYTh0UVZaQUtHR1JMZ01tNUc1WmgwUjEtT0p5S0prLW8xd245R0psVFZuakJab3lvUGFUcGFkcEJ1cUFrWVhpd0Z0QlpRMG03WTFReVN4UnV0LXJZY1hYdHkzczFycUVmczA3eDFRUjNfUDFrc3fSAdMBQVVfeXFMTk4xU09MQkNjLWpGX3A2NC02ZkRCOEQzQUZrekxKWUV6RmQ2VlJoNG1oRE5vMWJHaXQwUVBXUy1mcVVvZ2d2Z3NWMW91LVR3czFSNm5XZEVscGQzeXlxdXNfN0JfVnEzSkl2QURyRG1leG16TVJUTlhhbkstV3pueGhLRF9Cdk13TXJZSk9EYjNXOVNWT2JXb0t2UnhXQ29GUXpIalEwUzVQZG1lc0JuR1JIOHJROWtrSV9RYTNaYVlpeTl6UUdocGp3WDNIRHdDUzEwSQ?oc=5"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQa0hJakI5MElkTTZYMzBkbkhob1VLSmV3OUlkSjg0Z0dlSk5VVU9PVWpNdTI5OEFfaHZzMm1ZanRYTXNGTnYzTHg3Y0VjN3hBN1E4bkV3cU4wR1l4S18zX2lHc1RSU1NyMTkyNVlLS05ud3BjTGd2V3NsR3JkUmdjRFRkV1RXakZpMlFfWU5JQQ?oc=5"
       }
      ]
     }
@@ -398,54 +380,50 @@
    "title": "Insurance & health",
    "items": [
     {
-     "headline": "Jio Allianz General Insurance gets IRDAI registration and names a chairperson",
-     "summary": "Jio Allianz General Insurance has received IRDAI registration to enter the Indian market, and Mrugank Paranjape has been appointed its chairperson.",
-     "detail": "IRDAI is India's insurance regulator, and registration is the approval needed before a company can start writing business. Reports say the regulator granted five new insurance licences in 2026, taking the general insurer count to 30. The Jio Allianz entry adds to a crowded market where new players are looking at digital distribution and bundled products.",
-     "analysis": "New entrants increase competition, and the test will be how quickly they can build distribution and claims capacity.",
+     "headline": "IRDAI imposes Rs 4 crore penalty on Bajaj General Insurance over governance and accounting lapses",
+     "summary": "The Insurance Regulatory and Development Authority of India has fined Bajaj General Insurance Rs 4 crore over governance and accounting lapses.",
+     "detail": "IRDAI is the regulator for insurers in India and can levy penalties for breaches of its governance and reporting rules. Governance and accounting findings usually relate to board oversight, record-keeping and how financial statements are prepared. The same period has seen IRDAI propose three major changes for policyholders as 2027 begins, which the India Today report covers in detail.",
+     "analysis": "Regulatory penalties of this kind often lead insurers to strengthen internal controls, and they can also feed into investor and policyholder confidence.",
      "sources": [
       {
-       "name": "Reinsurance News",
-       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMkl6TFZQdU8tN2ZQdmN2WVpJVHdTY2ZRaTZhX0hLYmR6R29oaU9DUkR5bmlDZVpzX0NRTlJXTHF5TUdpc3pOd2ViWl9WYVBET3lqUkNvNk5ra1VDZS1scFMwUndSQ0pVSmk2a2ZJMHlJd2lqd0xoQlRvd2dNcWhhSlZpWUJoa2V5QnMxODJ5cWI4SFhzOHRjWk1MMDRXd1BvSE9OSVRJNUsybXVBaGln?oc=5"
+       "name": "CNBC TV18",
+       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVFo3N3NPUW1Ob0I2R29RWHA2TGk3TXprc0tTNzlTWGpTWjc4NmtwTG1LSlZlN0kxS1k2ZVREUkR3LTFTeGVYaXhQc1g1QzVIMG9UQ0E4THl6LTRXeHphZGFrekVVRmpXQ2NiWHhsQ0xJa3otbDQyd2R6UUdFOGg1Ym0wREJLcnR6SkdMTVQyYVJ5LWxLN05ydFV4VEp1YjVpbzNEQWhkUUJ3R3lkaGE1N29aaXFMVXAzU3M2NmI1YXF0UGxfWWhaOHVR0gHPAUFVX3lxTFBEOUtuV2NqaDZPUlp5dU9IdTVEazlXdmg1REdlSUlvODJnTy1yWGtlQ1lGN2lMYWJ6ZWJPcVQweWlhYXFaRGM5UVlLNnAtTE1UbWlSWWJXUHczVXFGenhWNUFja3otZGRsbGo3c1Brc3RTSFk0ajN5cHpNV0JrclJ6eXZJUDV1UU9CU3RpcHZGVi05Zkd6cy0waTFNcERscGw4SElOejlRcTlsSWlWYmY2Y1I3RXRCVlYwTnFGNk1oTmhUZ2lKYTlIakdnb2owYw?oc=5"
       },
       {
-       "name": "BW People",
-       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYWtKVl9MOXp1TllpNmI2VC1zTjE2RDVNbmFXY0ZURVkzcFBLcVc3Q1kzNVlLLUZFc1BuMEFVU1RseGdMQU9NanIxM3Y3SFlTamtpWGtlWXAtdlBjNi1NamgyYUFEdER1Ry1YeEY1WElJNmQ4MkxnZEozT3dDY2ZFMy1ETmI2UE43VWI3dXAzRTdQLVNhaldORGZlczNSNmJKN2hvU1JGQmo1b3RZZ2tTeA?oc=5"
-      },
+       "name": "India Today",
+       "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOM3BScGEtVjRtZ21rUGVtNm1JWEY3OVNVUTFnWHVwUWZlUFZmUGRCRGREeXh4RGxKeFcxeG1yUFdsV3FiUlJtbFdDMEMwVmlMRERBRGtvd2FfSTVXdmhjMDloWFRLYWhsdE04dHpweEZHZGd4akVMOERiT0hCMGllRjB6dGNEMFh3RzVLRm9VR29vRHg2TWl4bW9yZkRsc2JVUGs4eTAwRUNOaEZ1THNYOXZOMGtROXIzXzZEQlBGdnZibGVFNmlEX2k4enRzUGl3Uy1vU2RjdmdaYTMxaVZ3OTNQeFBjZTN2SkxJZDZOTEVHSHF2b09YQ9IB-AFBVV95cUxOM3BScGEtVjRtZ21rUGVtNm1JWEY3OVNVUTFnWHVwUWZlUFZmUGRCRGREeXh4RGxKeFcxeG1yUFdsV3FiUlJtbFdDMEMwVmlMRERBRGtvd2FfSTVXdmhjMDloWFRLYWhsdE04dHpweEZHZGd4akVMOERiT0hCMGllRjB6dGNEMFh3RzVLRm9VR29vRHg2TWl4bW9yZkRsc2JVUGs4eTAwRUNOaEZ1THNYOXZOMGtROXIzXzZEQlBGdnZibGVFNmlEX2k4enRzUGl3Uy1vU2RjdmdaYTMxaVZ3OTNQeFBjZTN2SkxJZDZOTEVHSHF2b09YQw?oc=5"
+      }
+     ]
+    },
+    {
+     "headline": "IRDAI extends deadline for insurance distribution reforms panel report to January 31",
+     "summary": "IRDAI has extended the deadline for the expert panel report on insurance distribution reforms to January 31, 2027.",
+     "detail": "Distribution reforms cover how insurance products are sold, including the role of agents, brokers and online channels, and how commissions are paid. The extension gives the expert committee more time to finish its recommendations, which are expected to shape how policies are marketed and sold in India. Several outlets reported the extension on the last day of 2026.",
+     "analysis": "The panel's final recommendations will be a key signal for how sales practices, commission structures and consumer protection are designed in the coming year.",
+     "sources": [
       {
        "name": "bfsi.economictimes.indiatimes.com",
-       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNzJfc0V5cGtlaHFSZ05hbVctRHNENV9iNENJcWpnTW9FemRqOGdXbUhsbm5KNjBzdExTS1JFWjlReEJTWlMydjktRzNxRXB5RENXUFllZkxDM0tFcHcteVhTRXF3WVU4dTlvb3B6Q0prQlNpRV9BVzUxU09VWkJXcDNjNmxJcVktLW5uTWh6Y3hnYVFSM3pWb0ZiVGpBbXZvSnZIaVlzZVNuRkhlU1VVMmd0MTZxUHdIcTJ4eXFKN0xiMG00MUNzeENuX09HVVRmMkZFdW1Yb1VObmPSAeABQVVfeXFMT05qSlF3b19HWkdnS2JWcGgxQ0tCaURlUUEybmM0ZmVXTjN3cnd4N3Z6U1p6WjQxR3ZNMTdSaDVFaU03TjNOdG5oX09OXzlBYTRvVXdNQlpCQlM0SExfSjNkaFRDaDNLRmJTeExKQzIxYXhtd0ZLLWQya21EeWFVenY0Q0Y5bk51SHRjX0ZtRU9CN2doYnN2OEdHZVppUDQwbEVsNWV1WDBkdWE5Mk9tbmdrTEtOTTliTHZlOEdsNVJES3YyVFVGRjFoZjhXbUlNM3F5c0kzYlpudjJFUFhyUEw?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNd0dBSmNvX0xpbUdBNVdIanpGeGRkWjI4cUJxT0hTNEthOEx3c2R2X3lSZkd0Z3lwTFFDU3hYZ0FkMzdrU0FfM01HOVd4bDJDeGxTcHhMYVlxNk1fN21sdGp3YkE5RmtzXzR2alVlNEdaYUFjMzRaVjR2Rm1oajFIc3ZPeEI5UTRPNkQzWE9DaEMtTEVQVlUzVkJpWXFraUlvNElQUkVZVWtUUXVLUWZyZWZRR2poQTJ5c29sdkRvRTRrdmlfbUJvOFlYQUU3UmdxamZDVFp3eGEtXy01UmfSAeMBQVVfeXFMUFB6X01PSUJVdGZtX1BuMFJrVlA4WjJya2d3S3hTaXZSTEFkZno2UWVJa2d6dzhmcTV2eXRlMkFScVhDOHltYzhnanFiUVR0UEU4bUh5Qkh4bFNwdkRrMEhYa1ZRMFNtZUNubVhJQTRNWEdYS05qb0MzZFcyMlF5N1dZWThHalZCanBGWlZRZjNTRGU5dTdLX0hNenVPaUhuNDNVYWNzdWFTODFtYThlVEVkcW1VRFpXZ0JETXZ3a2lCd2hNNkFpUWIwVW10VEhoV0s2eWhOTUJKZVNmc0pMQUVWU3c?oc=5"
+      },
+      {
+       "name": "BusinessLine",
+       "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOQlQ3UGJJc1pCV1I2alFXU3NGSURtRExHLUJ5LUNaelN3V1ppT2hNSmtoTXhITmtLMjRJLVpDUW9ULTdSLXRjd3hZYTNMQ19OWFlxMERERy1QVjhlYnk2YkpkRXBOb2p5bDl4RGVpSEljSUZNUU1YM0tCN1BjVFF2aTBfZGd6MFZWbmI1dVkySEQzWFdNTUtWX25zR0hxTEY2dnplN0lIN0tscHktSFhvbGlPdWdabTV3QTNxWUtQc0d3WDRYV2NBUXV2XzZKU1JYR3g2T0tKQ2pIeldoMkNTSjRGOEdtMmRPT1Q5Q2ItS2Rkb1lTeHNKMVAyZ9IBggJBVV95cUxOZTAtNXk5Vzg5TnNFdHlCZDljRWMtcmpXc09MeS1lYW54YWJEZHJsaG1zdzdkY2h1MmQxLURBSURCWkRobHhabWJxX0d1Zjd3V0p4aG5GdGIxbGxSQkVlbS1vOURPTHVnb0U4QmRfWTN2ZVg4VEFLXzltemQ2TDFQZUNEVHFNVUhORXZiS1Y5ck1pMktTcGx2ejF3Q054Z0ZWRWR1clRqNUxuT1VPV2NjbGZ1a0lHT2V2akZSc0pDTXp6R0VrYkhHNEtTUVBZSjNPQUpvUlFpZDZMeEctYUJOWnJzQWhsOGhhSlZRVVNRcWZvaEdvdjdXd2Q5bmoxLWV4ZXc?oc=5"
       }
      ]
     },
     {
-     "headline": "Property reinsurance rates fall up to 25% at January renewals",
-     "summary": "Reinsurance brokers say property reinsurance rates have fallen by as much as 25 per cent across EMEA and APAC at the January 1 renewals.",
-     "detail": "Reinsurance is insurance bought by insurers to protect themselves against large losses. Aon reports that reinsurance demand rose about 5 per cent, while Marsh Re reports global property catastrophe rates down about 15 per cent. Softer rates mean cheaper protection for cedents, but they can also signal that capacity is plentiful relative to demand.",
-     "analysis": "Lower rates help primary insurers' costs in the short term, but watch whether a major disaster reverses the trend at later renewals.",
+     "headline": "Aegist Specialty opens DIFC presence; Protective appoints new chief legal and AI officers",
+     "summary": "Reinsurance-focused firm Aegist Specialty has set up a presence in Dubai's DIFC, while Protective has named new chief legal and digital officers.",
+     "detail": "The DIFC is the financial free zone in Dubai where many insurers and reinsurers set up regional hubs to serve the Middle East, Africa and South Asia. Protective, a US-based insurer, has named Meyers as chief legal officer and Levy as chief digital and AI officer. Such leadership changes often reflect a push to strengthen legal, compliance and technology functions.",
+     "analysis": "A DIFC base gives Aegist a closer link to Gulf clients, and the AI-focused appointment at Protective shows how insurers are reorganising around digital tools.",
      "sources": [
       {
        "name": "Reinsurance News",
-       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYzdGRjVvc3pCT2lfbzIyRUFacWNRY0p6Q0d3S1hTUUVoLTZWRlBQTVRGQ2IweENBdDNaN2hLTjBiOFBZSnJFd3NZVXJKOXoxcWphXzVlZF9WLUZuZHJVN1hBQ0dMSlBxV3k3QklzZVZOM01ObEJYcmpibnBWejI5cktnYjFUVXBvSDhMWGJtV3BzakZQcmdjQk5aWk5xMUlZeFEzLTBCV1ZaRmc?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOHNrajZocVRhR3d6X2diVm5GSVhKdFJCdDhnWWhEbnQ0REVqYm0tdnZwcTY0VDJPN3dMNDY2UFJLbDVjSDdoaWVPTUphUWl6R2ptTGJvT1BOUV9RRDBWX25xSkQ3WkJsem5acGd1STZyZ0UwZG1EUVRhUFJpSjc5dQ?oc=5"
       },
       {
        "name": "Reinsurance News",
-       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeXFUR216RUpnVkhhU21fWGd2dWpBVWpkd25tYWhSZXBVM0JsbGlTd2dlazJnWmxrR3RVNnNxdmZuMS1KZXNzTGE2MlYyRGo1Q0d3c3VaWDJJWVYwZ0RVSlZlREJ2SmhFTTVCeVBtQzBZMVozS2NWcFhKYWlIbUtVM0xpcnByXzdkbWNMdkU0Rm5TSzloR3VsM2w2Y1JuNWhQMTVr?oc=5"
-      },
-      {
-       "name": "Reinsurance News",
-       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUm5iMnlYOUgyREdDcFZwbUd1Qi1VelVmaC1FTUhoY3hRTjN0NS1HWFJ3WFV3V0RUSFYyaWVaVzJMY2lLLWFxZjY5UEM0TVFXVUlrUVZiOTZfU3JJVU5XcXM3NEluMzI3RHlMcGFTS2ttRVVVaUY2bTVXT1FSSXpHVmN5UW96akZNYUl4dzlDcFF4MkxVNzE1cGZSR1JsZC1kQlZTTnpKNXVXSm1HU3VodE5rSGJiVi1Hc2Zsak5xZw?oc=5"
-      }
-     ]
-    },
-    {
-     "headline": "Cuba strikes could disrupt insurance across the Caribbean, rating agency warns",
-     "summary": "Morningstar DBRS says the US strikes on Cuba could trigger wider insurance market disruption across the Caribbean.",
-     "detail": "The rating agency's warning points to the risk of higher political and property risk premiums in the region, along with potential losses to businesses and assets. Insurers often reprice cover quickly after such events, and reinsurers can reduce appetite for exposed territories. The headlines do not indicate any specific losses or claims yet.",
-     "analysis": "Political risk cover is an area where pricing can shift abruptly, so watch for changes in terms for Caribbean businesses in the coming months.",
-     "sources": [
-      {
-       "name": "Reinsurance News",
-       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQelQ3NmpoX2lkMVpfa21LZllSYmpidFFuNHg0ZzEwd1o0ZG5rTlFJZ01mVnh1RVI2ZmR1eWlWWFgzSkNwMHBlRnRiVU9RNFBjd0NlLU5QYkEwY1dLT05NSkl3dGdkaVIwTWY4cnNzQXYxSTdOR3MwaDNLRlhFVlE0Vm4wU3ZmcVJmbGoxanhLaGFERk5FVGozTEFfVVJSZ2xpbnAwQTM2SmIySnpkOTFwOGRFM0k3aDExa2sxYjhZa29iVm1pVUVqb2VNQlRfMFU?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMlhOR195RmRkbVprX1h3OV9jQm16dFM3bnBrcUlSS2tJNzVHQmhrMkNLNmpSc3hwUnBUY2M4ZlZOcnFrZ2sxeXc4ODRmWGNYcHpOU3RVYXRPM1NMa1dvWExwRnZiQVduNmVlZUVuN1ZMZHVKcEFXM182Mjd2cGxwY0xFd2lUN1V1enlMU3ZmUXZIakh1TUZmeTBna0Y4SDh6OGd5eTdsTGIxYXVvd1E?oc=5"
       }
      ]
     }
@@ -456,54 +434,54 @@
    "title": "UAE & Gulf",
    "items": [
     {
-     "headline": "Flydubai co-pilot to stand trial in UAE on hijacking and terrorism charges",
-     "summary": "The UAE has ordered the trial of a flydubai co-pilot on charges including attempted murder and hijacking, with authorities saying he made a video praising Al Qaeda.",
-     "detail": "Authorities have said the co-pilot made a video praising Al Qaeda before the alleged plot against a captain. The case was referred to trial in the UAE, and reports describe the charges as attempted murder and hijacking. Public prosecution cases involving aviation security are closely followed in the Gulf and by airline passengers, and the headlines do not describe the defence's response.",
-     "analysis": "The case is a reminder of how aviation security checks work, and the court proceedings will set out the evidence.",
+     "headline": "Drone attack injures four at Dubai Airport amid Iran-linked escalation",
+     "summary": "A drone attack has injured four people at Dubai International Airport, in a development the headline links to escalating Gulf operations.",
+     "detail": "The report describes a drone attack at one of the world's busiest airports, with four injured. It comes amid heightened tension between the US and Iran and attacks across the region, including reports of missile interceptions in Saudi Arabia. Dubai airport has been preparing for a busy New Year period, and travellers have been advised to check for schedule changes.",
+     "analysis": "Security measures at UAE airports and any official account of the attack are what to follow, particularly for travel plans over the coming weeks.",
      "sources": [
       {
-       "name": "Al Jazeera",
-       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWTA5bFotUFoxVXBWeWxyUjd2ajRONVQxRmI2Vnp6bkwzQzB1MHNkVzVDd3ZmN1RhMmhIaFB0V1piUzc3X1M4Y3hTTnFMRzlnM3VLT3hEdzhJVElqdS1ORFpkWXRpeFNjS2dYMExCWmU2M3F2ZzhkTjY4WHd5bTdTZ2lfYzVhd0JudHgtenh6ZlUtckI4dFZYSElPa1ZOMmRmWFl5LUF4YnJtczNyN29YRWFiMFTSAboBQVVfeXFMUDE2clEzUFZ5MGpJQnNDQkUzclJaOXFoX1d2RmxIdXo1UmR3VTZPazZSSWh5a1hsNzJzYVRVMmZGek5HcTZUZ0RNbEduZG81ZEVyUUJ6dmpIZzdFYUlKd2xaa0E0YlM1bEd6WkkzUjVXd0sxZVBzSW90T1M0VHVNLTktck5CMGZvYVdoUXdKbmRucmFxa2hVcFVyREZMT1V1TFJuV1NlRW4tS21GVUQwS0twV1VkaEdkQWRB?oc=5"
+       "name": "DD News",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQlMtamRoYTR6SVlmVkhud0JRZWpndXpPZjZZUDFGd3phSE9jRE8yQTJ4RHNWLVczNXdRdHM4VjVFbmkzNkYxakplYy1DSXNCZFZLN3hvY19oY19VN3MyVS1VbTcyQzFKZE54SVVVbm1Ib1E5SUp5WHhqR3c1S3p6bFJDZ1YzWUNjcFp6Ym5qLXJiQ2V4cy1RYUxvZG9zSE5TTmRJZw?oc=5"
       },
       {
-       "name": "BBC",
-       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QdjF2dzdsTmQ5SUV6Q19HVGwxMmRGSzlGRVBiellkUHRCeWdkbVNPNXN6eGxnWG5EUUhhYkFNQi1Ob2JSd25Ya2t1Y3JyeVFSRVlSclBRekN4dE0?oc=5"
-      },
-      {
-       "name": "WSJ",
-       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdExCZk5jajRsYzRTZ0JvdUhtNXcyeVZOblhYMlVvZURhZkJsMWZ0VFlyOVJHY1VJM1pnUkhVMWdmYmsyd2dDcXNnVnl4QUowTFhlLTUxaExVQUh0b3N3dWlHdEQza3gwZ24wSWRGRmp0SEhYeXlyM0o0WmtKdjRMek1vRmJTcFpwNjJpQ3Z2WTVkc3A1V09fR1FpLXEtVG9WSXRjcTBtM0xuSEN1U0UzZkVtMm4?oc=5"
+       "name": "Condé Nast Traveller Middle East",
+       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOa21jLVBhSjFfM0F4SEIwRGQtaE9wM3R5RlEzUDFWdnp3a0t0UWNZalktVDEwejdkZnZJUFNzVmxTWUkyOTNlXzVlcUJXcVVrWmE3clpoSUNvaHY3cEVVbkphQ0laNEptTVA4WG5qWklJMENKSUNPNEswNk9jUGhDLVVrUnJuVVV4S3BlQXIwVDlONWdRS09iT1VTQVRzOGJ3bklfX3ByZ1ZudFRXa3FOeDUwdGU0dUUzN3Atc21uRjNpUzlUV2NUMk8xMlEzdlZ3bzR3bzhwaDVNMlR4MFluVWJyblBsdjg?oc=5"
       }
      ]
     },
     {
-     "headline": "UAE fuel prices for January 2027 out today",
-     "summary": "UAE fuel prices for January have been announced, and reports suggest a third straight drop is possible.",
-     "detail": "The UAE sets fuel prices monthly, based on international oil prices and other factors. Gulf News reports the question of whether a third consecutive fall will happen was asked before the announcement. Rising crude in recent days linked to Iran tensions adds uncertainty for future months, even if the January price moves are small.",
-     "analysis": "Local fuel prices tend to follow global crude, so the trend in oil markets will shape the February announcement.",
+     "headline": "Airlines and travel firms scramble as Middle East conflict disrupts routes",
+     "summary": "Airlines and travel operators are dealing with the fallout from the Middle East conflict, and one forecast says Middle East airlines could lose $2.9 billion in 2026 before a 2027 recovery.",
+     "detail": "Reports describe airlines and travel firms adjusting schedules, rerouting flights and managing cancellations as the conflict affects airspace. Forbes Middle East expects Middle East carriers to post heavy losses this year before a recovery is expected in 2027. Gulf hubs such as Dubai depend heavily on transit traffic, so disruptions ripple quickly through global travel.",
+     "analysis": "For the UAE, the pace of any airspace normalisation will decide how quickly transit traffic recovers.",
      "sources": [
       {
-       "name": "Gulf News",
-       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMjEyMEg4c2FJTGVIWTZTU3NFeG5mRnYxaTE3dDJ0VTY1aUQ4NGEtSXE1M29DZlFMOTdyZ2pSd0pMT1pkMjRScHpPa1AxOXNuVmF0aGlTU21QM0VXMDdzbHVaazZsc3RBV09aWnZLVlhHRnljdnF5d2wwWHBTVGRfeDdHaFgzYTBhVmhyeXVLd0NzblZHa18ybm1iUnRkeE5WNmlxVzN1U3h5dGFqQlotbWdsWVBXVDRwWmFBSWZUckx4d1dkMlUw0gHaAUFVX3lxTFA4ekZ2UWtHenB2VE1OYVJwUUhZRWpzY25lNmF5Nk42aktqazdGb3RYX1ZiSFBMQTIyZzdmdWQyOGg2WVFCaURMdllYX0dwdFZSVEx4aUVGY1psX0d2WGRpOEh0RWpVZ0VhVnhkQ1VBUXVMZmQ1bXFfVmJyMFpLN3Z1WC16TTNxTFJtTGR4UXppWWFqOTFVT2hVRUpob3pJd3Iza0UwTTZRbXBzMnJLZXljUDBJTVhWZC1jcXd3X1Nmd2U1SElFQVBZejdVb0xnSkxkbWJHbUgtVHh3?oc=5"
+       "name": "DD News",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNc1BTZ0pmejlOdEtoU2tnbWRacmUtUjZXb0hnTTUzZGowdXo1VzRiNkZNLXdqcWpXUThCTzJzRDRGU0w4UkV5ZTAyZHg3TkNVZFM2T1pJSTlINXZtRk9YRFdJMTk2dUFNa2JnRk1oNWdnVHRDUXFrTUR2UHRKaWVfano5VGdqQXVIYXBDV3M2emNKSHVla2ZDNUJObk1TTHJ2?oc=5"
       },
       {
-       "name": "FXStreet",
-       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTUhJdXJiMklyQ295V0FhY2gxTm5oRGRxTE5XdHhDUTlkY3EyVEFTc2w3eGhWdkF4WURBM183SkV3SWhKRVJZcGVSTmRqd1pDT040VFEzSG5iR2FBbU1FS1l2NFlzNDRMVjdEZDdUQ0NxQllaN3B1OTZTM0QzMWdXdzVWcW90U0wzS1EtZ1JjM1A4OGVYVzdiQ1BZczE1SnJ0OWV3NWxR?oc=5"
+       "name": "Forbes Middle East",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOTZESjJZdEUyR3U5OFktTG5JSWlDamxGSHNEUld6NzRBeXRfd29YSWdBMFo3SmhsYlM5M3YxNmFXSXVTOF9McUttUjQxVnN6NHRDakktYXpkVnBjVDY2eGhYV1Y4TFVDOExxU3dobk5DcjZ4Q2w1QUlXSklOSFNwSUhmbmY3bHpPcTI0SFc3dEVBdi1vQ1RjakVoODg5X1pvb25kb2dHYi1NUGdNNjV5NWpFcmd6QQ?oc=5"
       }
      ]
     },
     {
-     "headline": "Dubai New Year's Eve road closures, Metro times and free shuttles",
-     "summary": "Dubai's transport authority has announced free shuttles for New Year's Eve, and guidance on road closures and Metro timings is out.",
-     "detail": "The National has published a guide covering road closures, Metro services and free buses for the celebrations. The RTA's free shuttle service is intended to ease travel around crowded areas on the night. Typically, road closures for major events begin hours before midnight and remain in place into the early morning.",
-     "analysis": "Those planning to move around the city should check the latest transport notices, as closures can change at short notice.",
+     "headline": "Saudi Arabia intercepts missiles over Al Jubail as regional tensions persist",
+     "summary": "Saudi Arabia has reported intercepting missiles at Al Jubail, one of several security incidents in the Gulf over the past day.",
+     "detail": "Al Jubail is an industrial city on the Gulf coast that houses major petrochemical facilities, so interceptions there draw attention to energy infrastructure. Separate reports describe an attack on Riyadh's King Khalid International Airport that a Saudi-led coalition blames on the Houthis, though the details of that report are less firmly confirmed. Gulf governments have been coordinating with Egypt and other partners on regional developments.",
+     "analysis": "Gulf security and the safety of energy and aviation sites will shape insurance, travel and investment decisions in the region.",
      "sources": [
       {
-       "name": "The National",
-       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYXhENlM5TGt5U3hfODNpbE1Md004Y2QtUkR0Rk1xcHh5WTY0LWVrc2d2UThCSVRYcld0TGt5STRZQUFBYmNMWktwV1Q4R016ejFYVFlEVThVam03V0ZSWHRiRDBoRG1jdWtMYzFUR3k2am4wNk1fN1FXbjdBSUIwdHVQdE9CZkJON2hUeG5PLXVscmdldV9VVk82RzVBaUhmQl9PN1o3SjNHcDRwcG14bGk2UVBQM01TLUU2RjQ1RQ?oc=5"
+       "name": "DD News",
+       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5NNlJpRVF5R190bFRYbUdZdHdpUVFxNkR3MkRkd29ndDhHVVp4UGRuN2dTMDVXdlhjcVFySXdrLVdQeVRJY2F5eXJRdkZkR0ZMbWVZTHBLbUpMWXBBYy1aLTd4eGE3LUJPc2NWTWRtT1dsYmJQejRkMU5GNA?oc=5"
       },
       {
-       "name": "Curly Tales",
-       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdVFmNHBGcU1pZXYzUUdJUWNSU1RkbS1aVEs2akV2WlJVVTMwR0VvWEcxR1pPMlk4RFFUS25Mc2prcW11MkUxYU1oZnZIM0g3U1B4bU1SUFhzYktNSEFjQTRoaDQ5NVcybkttZW5TM0dia3duZEFad3NnNUFuWV9NRU9SN2lhQTQ0T1RJd3A5UmxLcWN0alV4REt2U0pWVHJJQWliSGVJV1NQejlHM25BR1dXbzB6Si140gG-AUFVX3lxTE1vODZWZ2lBQ3hFdXdIdG1EdUJmZ0FUQnZYVTZCOW5VMWJ6U3E0MXloU0F4a0J2NFl5bGUyeXNtWkdoZERqcVJacnBORDJlQXcyMWE4U2RIWWtiR2RpREhTRURITld1SUdPTE1PNXFDWmpyUjJseUtqLThZTkRtX2Y1WDNDMkhCTjVLNm9IVlNVcjUyUkpVSEo1cFNJanpJVDBzd281NVhuMmZUb2tTTzlXcU5nZi1ZOS14cXJVWXc?oc=5"
+       "name": "Avi-Go",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBMbExCeWtSVXU4Ql8zRFItOERyNXdqWnV1clFTVGxpMGp2azNVN2NGRmxWQ2g3VTFaR0x6QnE1SXVyU29KcXRGeloydFl6ZGNUNmdLSFF3NTZLYWpPeEl2MWktNEhfaHZRcUE5Nm51dFppcnM?oc=5"
+      },
+      {
+       "name": "ASHARQ AL-AWSAT English",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZE1rOElvRWZZdnB0c3BqTWZpcmp4YUR3dHgzd2NpbVFaU2RNMUxteXk2d3pNYUVQRFRzNGNXNmUyQUQyQmw1TWhXcmx2dWNaeEFXUW9LNF93ZG9Oakd5SXo2V0R4VlZBZktSNmNGVW1CdkJWeU5uOEI3ZE44V3QxNTFOZ2dxdFRtZWJCRkZQR0NZbVlMS3AzZTB6YnhPbXhZZUJ4Q3RYS3Q?oc=5"
       }
      ]
     }
@@ -514,82 +492,74 @@
    "title": "Money & markets",
    "items": [
     {
-     "headline": "Sensex and Nifty open higher on the final trading day of 2026",
-     "summary": "Indian equities opened slightly higher on the last trading day of 2026, led by metal, IT and FMCG stocks, though early gains have been uneven.",
-     "detail": "Early trade showed the Sensex up about 103 points near 81,650 and the Nifty up about 35 points near 25,113. Reports say some gains faded as the session went on, and the market was cautious given weak global cues and Wall Street's recent selloff. The GIFT Nifty pre-open indicator had pointed to a slightly weaker start before the open.",
-     "analysis": "Year-end trading is often thin, so the moves may not signal a trend, and oil prices and US rate expectations are the factors to watch.",
+     "headline": "Sensex and Nifty slip at the open as crude oil jumps on Iran tensions",
+     "summary": "Indian benchmarks opened lower on the first trading day of 2027, with the Sensex down more than 300 points in early trade as crude prices surged.",
+     "detail": "The Sensex fell about 322 points to 81,926.59 in early trade, and the Nifty 50 was down 0.43% on the day's open. Brent crude surged around 7% as reports of possible renewed US strikes on Iran and attacks on tankers lifted energy prices. Energy-sensitive sectors came under pressure, while some stocks recovered from early losses during the session.",
+     "analysis": "Oil is the main driver of sentiment, so any change in Iran policy or Hormuz shipping will move Indian equities quickly.",
      "sources": [
       {
        "name": "ETV Bharat",
-       "url": "https://www.etvbharat.com/en/business/stock-market-news-on-december-31-2026-sensex-nifty-updates-crude-oil-prices-enn26123101161"
+       "url": "https://www.etvbharat.com/en/business/stock-market-news-on-january-1-2027-bse-sensex-nifty-crudeoil-prices-fii-enn27010101164"
       },
       {
-       "name": "Kotak Neo",
-       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNa3hBQTZYRU1CenJtN3NfUjUya0NxYnNBVU55S1Fva3UyYmhSbVJkWlRLU2hZS0hOVU52WG1LZVJiRUhJemQ0Vm1ra3dHZ2dnUGx0VjJVczFYdEx2YmdfLVFZUFVSOVV2ZWFuRHFUQUJTcjZxek04SWh3cnIzQ251X1J4RmI4allpdnRmcVVITWtxRzBRV1B3R1lGU010RUNGOVhJVmRjVldqaHhKNURqb2pUR0REUlNJaEkyOHBRcDVOUC1FdU1wRVJYOXkzNUR3TTJYM2Y2TEhCUQ?oc=5"
+       "name": "The Indian Express",
+       "url": "https://indianexpress.com/article/business/stock-market-sensex-falls-400-points-nifty-down-0-43-on-first-trading-day-january-1-2027-11029114/"
       },
       {
-       "name": "Business Today",
-       "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQVlM3TWFRUFJrS01JVnAzbGk4RDZaSWoxMFhFWEVVMTlDNlg3UU5aYkt2ZnRhbllQaFZYRl9lTlpsLXFiLU5wMnhrTFY1OUJWYnhRRE1IdWphXzc1andVVW0wMkROMjRFNDNWUS1yWlJFZ1N6NHMxdlFLdGp2UkdwZ0cyczR1bUxRTG9QM3lITXJKX1N6LVlTMjc4U2lDaVN0X3hQM2w0cldUS0pLZS1qNDBpSy1Za2RNNUN3YkllaGlTamxEaTdDemlsNlFROWxIRkF3T1NKSW83U2pnb2VKWW9wMW5OaXpaYnRtQ1VDcmZnRGFWSXhiV9IB_gFBVV95cUxOUzNqN1dEWW9EZVhoc2c4Mmtlb2dhQXVoam9TVjVjQm1oeVJoOTN6MVVtd1RIc0JJbThxMGNiWUhSTFRfRGs2cG9wZVAzVU0xOGJaUXlxTkRVczBlZTdRUUpvQzNTVlRxRHdTM3RUdVVCSDE0RDlqX0ZwbXpYZTNVajR4d19WWWZLbGNBQWZUdzRzWlItbENKMUwyd2dkRTlzQnlra2YxUkpqbElzdkRXdWdBLWVqQ0hQcGx0ZU9EQ0R5Z0F0ejZTdjE2SElPdHV6Z3V0STFCUjZuY0tpU3A1SlNNS3VnZHo3eS13cE9uMjNzcVREdWE0ZEpWQUJhQQ?oc=5"
+       "name": "Moneycontrol.com",
+       "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPVWhLWVAwV28tOFB0bEFnaXFZYjA4TEVzZE83WVVnajhRcXZmT3VHZVRGR2xxc0NQTkE5a1dFNlpkMHFtN1NtaUJ4M2tfTzBiRGZqUGFoMGFGZjhzTTFxaW9GcUVpUzZwdzNjWW9NRWVCS2dCb2RNejlNVDAzM2Y4X01tQnBRaFhqVUdFSWp2eXpUY01NUmlZRjlpSFg4ZzJnblBEMFR5a1BlY0ZITmxmdE9aVzBwcVM4UXFSdGp6NDI1d2ZJMkllUmRBUGNWcHVTNGJZWXg5WkdZQlVQRWQzM0hHNktZNXlTeVFicHp6RGh5Y25yRldFVNIB_gFBVV95cUxNYkdvaG1uc3h2bFduN0J0UDNvNW84SEJlNy1jbDJFYjV0TW1kMll5QlZINkp6TGJvVG9feE9VNjFyaTc5Yk1NQklRNENpUWFaRldsQ2JJZEwxRXlXYUdhS05KMWYzQTJsemE2SHE2M3lKNl9VcjhNSklJVXNybFZwVUVjaWs0RlZJVUZxaDRrWm1lcm9fa2VoLV9aWFVHQ2VaZGpyYVdweXlTRHJnZG5aMGNmeml6M0hLQm9icklUelpYaEo2Q1BIUmc5VzhoVmk1M1dsazdBMlNWVnY1MnR3ZzQ3YmFCeFZnVmxObVhoa2I0STlYYzhORUs4YmNQZw?oc=5"
+      }
+     ]
+    },
+    {
+     "headline": "Rupee starts 2027 weaker, near 94 to the dollar, after ending 2026 at 93.45",
+     "summary": "The rupee slipped in early trade on the new year, falling 44 paise to 93.90 against the dollar as oil and the dollar strengthened.",
+     "detail": "The rupee ended 2026 at 93.45 per dollar. Reports say the dollar had its best year in a decade and that the rupee was heading for its worst month since March. A Business Standard poll sees the rupee at around 96.50 per dollar by December 2027, which reflects expectations of continued pressure. A weaker rupee raises the cost of imported oil, which adds to inflation and to the cost of overseas travel and education for Indian families.",
+     "analysis": "The rupee's direction will depend heavily on oil prices and US interest rate expectations, which are both uncertain at present.",
+     "sources": [
+      {
+       "name": "The Hindu",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNGRhcVk2V19CS01oV1N2SXNzRURXT19zVFR3LWhBcmw3cTZnTktYMERFOURqdDZNQzI1aU1sTDZMY3k5ckRtSklHRVVBMUdRV2xSYUdkLWtrQjN2dWN1VEFqZVNjUFZKR0hmQnFlWEtTNWFVdTBKd1ZNbTFQWXhQbjVrdGE4SmJpd0pfS1pNTkNzVUlkLXJaNzFqenVEX0JZN1FhcDBEUllrN0xoREdYZXBSU0NqXzM10gG_AUFVX3lxTE1YdnIxLWdzWkt5ZlctZTVYcjd3eVBUZDNDY2wwNEhzNHVVV21qN0l5Y2xFSTJVWW5Fb0JqMEZvNU1rYTE4Z0xrNTZrazhQWEtzeWstSC01djR1b01KMTFCZ3c4cWh3MWoxeHRJV1k5WGdHQ2xxSUM5OVdCNWd0MUI2d2xub21ET3ZGWnBBdjExUmtEWmw4cXdXLWhoZ2cxa2VyN1ZqNDhjdl9ORHgydElVVHJFVnE2M3BocGdvLXpj?oc=5"
+      },
+      {
+       "name": "The Pioneer",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeUVVWFdaaUtGYUNIYmRZQ2pZLVNWbXZnblM1SWNabDhKNXhYb0hSS0ZDaGdKa1FqNGk1SF9mb3I0M0hFdDBwYnlocXVURmxVVjRFbkhLU3RLY2tId1lYQnpyLTJDMTZTMnNwXzBxV2xGOTRGUndWdEg1eDhoZnU3UlBwTm5BZ9IBkwFBVV95cUxQdmdDdVJFN0VEdXYzRi1vX0ptRG81cVM1WUFMRVhRNHdvN2h1Y2Q2Uzg4TzlzVV8zSldaTGM5cUdtOGU2UW8xVDd4dE5VQWM2NHZ2UnNWeVlLSVFIQWNoOVFyOVlEdVlDRmNuUVpBYXFvaXN4SW9sX24xYlJ3QzVfYncwckduc0w2Z0tkQmN3UVhaRDg?oc=5"
+      },
+      {
+       "name": "Business Standard",
+       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQb3hSbDdMYVVYS2dJQjR5bjc5VXFhdmZKMWV3Yk5NZWdNUk13UWhnNVZ6cWNwU0ZLNUtpbS1nbGFNSDI5OUVYdkNwUUI3YmtLVjc0Z0JScWFZa1Q1andWYjQ4aHJXcGMtTnI3SThQY2ZyQ1Aza0t3djIzMVRtN25kRERteFpGcWFTRWtTWUVFMVZ6dmhjeWRNOGkyNmhQaWpBSmVDaG5PLXpIMlNBSTZheEFqV05ESU1ORGNzeE5FQXA2QXZwaEVYTUVUODJ6VjItTTJaTNIB2gFBVV95cUxNWGtiLXUyeUgzUkthbmxGTzFjd3ZydGNzYm91ZGNid2lHYzBoanVtOGhna2RPal9NbUJraWtfQklJT2NSYTFkSXNHYkdHOXV1WVVrTk9nNlc3U2dDVlRKSEc3eUVSSHJTX3hVcE1RcjhOV2toYVlSbWRUbXAxTEZxenJQMUFhaHNIakloa2VqYy01NXVHd3k2Tk16NHhCSE9xdE5JNmRldWJIaDlncXZZWi1SMjZNUlFCd25oV21KZEtoeTN3c055M01hRkptY3cyWVpKa3BGcW5Vdw?oc=5"
+      },
+      {
+       "name": "DD India",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE44NktkNEJSYV9ZWDFFdmhVQ0JKeFA5VnY0akh5MVRQVGJlNlVUbzlZdHk2VkU2T3BIYU1yLVFYWlJrYWNycXdOeDBzdkdOY3RpS2lqZFlHa25uM3lJWGhxMVNKLTJNWXhJVGNWX0w0UEFMZWM?oc=5"
+      }
+     ]
+    },
+    {
+     "headline": "US stocks post longest monthly losing streak since 2011; Indian bonds have worst year in four",
+     "summary": "The S&P 500 has recorded its longest monthly losing streak since 2011, and Indian government bonds closed out their worst year in four years.",
+     "detail": "Investopedia reports the S&P 500 finishing the year with a losing run, while Reuters notes US stocks were down for a fourth straight day at year end. Indian bond markets had their worst year since 2022, which reflects rising yields and the pressure from oil prices and the currency. Global investors have also been weighing geopolitical risks through the year, which has been a central theme in investor outlooks for 2027.",
+     "analysis": "Global risk sentiment and Fed policy expectations will shape how foreign investors treat Indian assets in the early weeks of 2027.",
+     "sources": [
+      {
+       "name": "Investopedia",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZnMtaWlyYlEwRlZvbURRVEhYVm4zbFRDM2V3dmlqekV0OVNSQ01aY0RWRTJEak9aVjFNR0xRWF84NENZbkE0bDVlTzdMTElnenV3ME5mN2V2M2t1V1JUMWEtb2hGUGNwRy0xT1ZxOHdVOS1scFRJMWduRVJ6MDJkMzQ5MEs0MzZTcU5aRVdnSnZ2UU1LalBtdElR?oc=5"
       },
       {
        "name": "bfsi.economictimes.indiatimes.com",
-       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaWUwV1ZpeWpnc1czWlA0T2gtVF9MSkw4RWlNWTFTdHR0WlhHS3JZOUhoUklWS1dZeXVOVUplQ3BhSjg2eVE1TTlZaUU2TGhzQzY5bl9vMGhlMG1iTGpjNEdIZTNTckU1VjY1VExIYktQRnNqTFMtdUlDTm8tSXZ1OTRBSmt4UGxIVEhXODd2bjBCU2xTUHR2MmtXWEVMeWNSS0MxWnBMcE9uWHhNR0lzc1FVYV93MVBVaEJHSFFIRDYyRl84cHFsZkh4MFNKWktfN1JIQzRIY0bSAd4BQVVfeXFMTmlfX3loeXlYYVU5dUw1bGpoT3NsSjRPc3VwN1Y0M1ZiQlBoVXIxYTcxLTZCMDNNeEpmV1d3QmhjYXFlOUkzMkg2NmZHaWgwX25Jbi0wWmFTYjk1Z2hNUl8xUVRKSE9ZU1BjRmdvUHRBMUdtamUyM0pEeTlrd1B2ZE9SeERXNEd6eEZYTDBEY253Z1pWNzdiLWU0UldRd3g4VnYtRDFKWU9OSUI3Yjd5NE9GRXNieDRFenZnbjNSR01zMWtyWkowbWtRekxzWTRYWFdSNGVzM0FRSXM4RTZ3?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYUJZbVFxR2N2RnFFZHJQcHFxNnB5VGZacFJYTG1wd0dTWVE5Sl9VX3lOSVZCMTk0anNJckV0US1nc181aHZ2YWpkVjRlYWxxcXJRR0JzaENiYjdydjd4bEdPRDd6aFh1QWdnWENTRGRwdmhIR21EOFFTaDZfVXkwNmt3R29ZcXR1ZTdIU3FSRHpBQ1BZczlJWDFRTEJGQ3NqZlZTYWtyVmtleTNvc09La29YWdIBuAFBVV95cUxPMk13R1pvZVd3RVVLOHAzd185S1VwaEN5WGtkbldZQ1N5WXllMEhiSlV4YmdybDJyZVNGUy0xbzNhR0hxSTJJU1ZDbU1YcFl0VnR6TVVNT1MwV2M5bi1oSFJNQTdJTnlua3NWbmpQYVlXRmRfVVlHa3NTc2M0dDEtaTVkMXk5YTdCUVdaQ1h3MWhvaU5pNlVYcFFPUDFwcm4xaklhb0RBZy16aFNKSzdoODhaaml1V1lK?oc=5"
       }
      ]
     },
     {
-     "headline": "Rupee heads for its worst month since March as oil and the dollar harden",
-     "summary": "The rupee fell to about 93.85 against the dollar in early trade and is set for its worst month since March, with reports calling it the longest losing run since 2001.",
-     "detail": "Reuters reports the dollar has strengthened past 107 on the index, while higher crude adds pressure on India's import bill. Bloomberg notes the rupee's worst run in about 25 years has put the RBI in focus. Some reports say the rupee recovered part of its 2026 losses earlier in the year on RBI intervention and foreign flows.",
-     "analysis": "The RBI's willingness to intervene and the path of oil prices will shape the rupee's next moves, with import costs the main channel to households.",
+     "headline": "GST collections rise 24% to Rs 2.16 lakh crore in December",
+     "summary": "Gross GST collections rose 24% to over Rs 2.16 lakh crore in December, according to reports.",
+     "detail": "GST collections are a closely watched indicator of consumption and business activity in India. A 24% rise in a single month is a strong figure, though monthly numbers can be affected by timing and one-off factors. Several outlets have reported the same figure, which gives it solid confirmation.",
+     "analysis": "Economists will look at whether the trend holds in coming months, as that is a better guide to underlying demand than a single strong month.",
      "sources": [
       {
-       "name": "Reuters",
-       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTWNsTFhoeVpwdmp0NGNITjRzM2thOE9aUWtsTDdYREJsaW1yQm13NzlNX2JqTmVHMHkxVnB5RFdVV2cwQWUxNzVMTUFpMXlKa3JuSUVkWUVVUVo3cWFEcXhXaThpcWhUM04wdS1sZU5pVWVldk85MnNsLUdGUEMtb2xWMXlsNkZyQ01QUTlxc2ExRnl5UWRxUFZhdWRRR0FUaGZMN2RmZw?oc=5"
-      },
-      {
-       "name": "Bloomberg.com",
-       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSGp6UU9wbnhOQVZHZGRNeTItOTd5dk9HZkRjUURPUVZYeVVJTnNXSUxyQy0tUW9MYVFxRXhadjhPeDkwb19PZThGdmt2SUVOeklEOG12QnM4TWRBQzlzMWRIc2lsbWI1cDJyNDBURlFDeDd2QkV3a3Z3QkhDWEc3MzltVjdRQnJhWTRzOFlzRTIzdlVBT3N0SDhKMlA1YTkyS3BuanRmV0dLSFZkMllmaHpaWWh0TW00WWh0QWMwZw?oc=5"
-      },
-      {
-       "name": "Rediff.com",
-       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYXFfNlRTWnMtYXVNRkVNMXRoaHdONndrUE0ybmtOMUdYbE93YV9vSlVPOGp0MWkxSkZVUHlUSzNYYzdxazBuUkhxVmRTbFpZX1dMdDFNNjVYN2h0c1hzU2dzMk9OeXE4d0VRemJFQ2E0MG9fbG8zaHcwVmZGUEthZ3ZKUGtLbUpxQTNzaERsZG16WXZKdWhPcHowNVJ0MDNxdzFVeW9EaUFSX3pNSHhpOGxTS0ZMUzVMQ0NLMU1zUQ?oc=5"
-      },
-      {
-       "name": "The New Indian Express",
-       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNd0p5Z3RHTElHbVluWW90eGRtd3VaOHhIMjhPcEhGcEI2TU5xUmFSLWplSzY4S0pZeFc1WEM5Mzh2aXFPNHI2QnBwMkl6YVhBTUc5cnlPWEhqbTdXU2E5YTFPNS0xd3FZNjQ4bmdkS19tQmpqY0NHc1FrZFhZZ3FEM18wbHgzdjM5a2xsTUlNeklvWlFuZGd3WFBPZ3p3MTZNQ3F0LWRwQ19VWmxZZDg3YnE4cWIyQU91QVFibGxB0gHLAUFVX3lxTFBDZUZrUHhyYzdoMmVKRktOWnVxSF8zcm5IaXlGMjF6eko1TFhTcTA4NVFsaFlRVzZHdlFUT3hHc0w1bFVHZGxnQ3V3ajlzczJDVHJCWE5oeE1NdzBDZlVDdnlEeV83SlphR3BHOVoyUUw4bzNkQi1pdF9lblpQaUZ1UTNSYnF1WHhQanUzQ001TmU3bEQ5VlNFR1h0LTkzdFQ3Z3pEWHVhdHpnSWJXd1pCVDVLVVNDY0lnZmtHODROQmJvaG1BZWZkejlR?oc=5"
-      }
-     ]
-    },
-    {
-     "headline": "Hawkish Fed minutes leave global shares under pressure",
-     "summary": "Minutes from the US Federal Reserve's December meeting show almost all officials see more rate increases needed, weighing on global shares.",
-     "detail": "The minutes describe concern that inflation progress has stalled, with several officials open to bigger moves. Markets had been watching for signals on the path of US interest rates, and the message was seen as more hawkish than many had expected. Asian markets were subdued and Wall Street ended lower amid caution over the AI trade.",
-     "analysis": "Higher US rates tend to draw capital toward the dollar and away from emerging markets like India, so the Fed path matters for the rupee and foreign flows.",
-     "sources": [
-      {
-       "name": "Reuters",
-       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5"
-      },
-      {
-       "name": "The National",
-       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRjNHX25VUS1UcjBuU3lJb2RtY25COHRLYUlXb3o2N3VscWw3UDlGUktMZkc3X2RSMkNTMlE4ejBjWGJLSmhqRmZ3SEpUSmhTVDliR3RCVGRFRU5ZMWQ0TXYtTnFSeUpVNEpYamtlcEVTYVc0NkpYUDBmbjVvb285NlprWlVVR1lwOG93?oc=5"
-      },
-      {
-       "name": "Reuters",
-       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5"
-      }
-     ]
-    },
-    {
-     "headline": "US to impose 15% tariff on refined copper imports from January 1",
-     "summary": "The US will apply a 15 per cent tariff on refined copper imports from January 1, with the rate reported to rise further in 2028.",
-     "detail": "The measure is aimed at boosting domestic copper processing and reducing reliance on imports. Indian copper and cable makers saw share gains on the news, as analysts reassessed the sector. Copper is a key input for power equipment and electronics, so higher costs in the US can ripple through global supply chains.",
-     "analysis": "Trade-related commodity duties can reshape export flows, and watch whether Indian and other exporters redirect shipments.",
-     "sources": [
-      {
-       "name": "Bloomberg.com",
-       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM0ZpTWY3V2FZTWFQbVh5LXZJbGloUWcwNjMzV1NQU2gzZWdYS1BwMVVHNXhJTElPelJlQVplN1laT3g4QVZjektMckRMY3Z2QlYxT3BwMkVKRlZ3Q0xjdUZiVHVoakItckZTZE9CYVY2TDdWYzB5dFBjV0dkQVRiYTB3LTRDSFIxblVoaEZ2S1pObjMzNl96bFpiUzU1alBScFJDX1pFLVo1SmtEZ3FB?oc=5"
+       "name": "Moneycontrol.com",
+       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUFh3VG1fMmRTQVYta3Z3WHBYMk5oOEFjSU1HdzRuQmE4ejBCUUk2QllrbzNWQzNfelVldlV4Rk1uSzNIcWV3OWE4QnVYTnNtRUkzc1pudGRYbjRtSVJvSVNDNF93am1iRm1vd3prTjUycWNXcEtsNl9Sc1hUSE9uSUZ1S2ZOWmE5aUx3dmZhd2FsalczR1hGTGh3ZDRiODI0c01PS2tFWTQyZ1NMdmRkM2lZRmg4ZjB6UmJLcWQ3WlHSAcYBQVVfeXFMT3hOLVNLUGlTVE9jZVQtdHJEMmVJRlRsZlJBSkltYmNHNjFqczFpbUNnamR6OUU4bnhnSUV1aUN6VVpHYjJISUNFSmJFUkZpR0V0UE1md1pOLXBMa1VHTGdwNElQNlVOa1dFakdyX3YyWVhVZnFseTFKMXpEYS01UG45aFZqTXVaSVItOEd1RlVEcWJSWXlLcG02b19fa3BReWhEc3IyNWNXYzFYUFJLYUV5WWVBMzFOeTMtcU9pcnhXWjhWSzZB?oc=5"
       }
      ]
     }
@@ -600,58 +570,66 @@
    "title": "Tech & AI",
    "items": [
     {
-     "headline": "ISRO plans 14 launches in 2027 as private sector role grows",
-     "summary": "ISRO has outlined plans for 14 launches in 2027, with the government saying private sector entry has strengthened the space programme.",
-     "detail": "Reports say the plan focuses on national missions, and the government credits private firms with adding capacity to the programme. Congress MP Shashi Tharoor has questioned ISRO over staff exits and the lower number of launches in 2026, and a minister has responded to those concerns. The headlines do not give the specific missions planned.",
-     "analysis": "Launch cadence is a useful gauge of India's space capacity, so the 2027 schedule and the staffing debate will be worth tracking.",
+     "headline": "Hackers race to exploit recently found iOS flaws; Indian government issues alert",
+     "summary": "Security researchers say attackers are moving quickly to weaponise recently discovered iOS vulnerabilities, and India's government has issued a security alert for Apple users.",
+     "detail": "Reports say an exploit kit targeting iOS 27 has appeared, and that up to 350 million iPhones may be at risk while the flaws remain unpatched. Separately, researchers say iPhone attack code was hidden on more than 2,000 websites, with server addresses concealed in brand logos. Users are generally advised to install the latest updates and keep to trusted sources to reduce risk.",
+     "analysis": "Apple's patch timing and how widely the exploit kit spreads will determine how many devices are exposed over the next few weeks.",
      "sources": [
       {
-       "name": "tele.net",
-       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeHloWjI1RmY2Z195NVlQOEg3bk9ZRHJlVmMyUVlXMk13bk50WXpWckZMaWdQNldlVG1USWgyN09XSm5KdGw1WmJaa3M0cG9VZ0o5Rks3ZGZ6aFhIOUQ0MGdvNHlKSENLdWVEV2MzdGk5VlVRT1J6eU83eTJnQmIwc3BkX0w0ZU9vZ2JJTGxkQkhLc1VzcnV5OUZCdlpCZw?oc=5"
+       "name": "The Hindu",
+       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPMjVrMm1XV210T2JlRXZsTnEta0RhVmlieXNvZmtMZmFhYWRyV1ZUOWIwVURLZkE2YzBXSzVpYmNvQlVyYlBXSmR0dHZLUkpyV19fTlM0YVpzck82c1poWUtZdEMybTFRRE5fUmpYTTRMelZYUHpSdlpQSkNDaGk3Y3lYSWZ1cFF1Q2IzMnlTMjhCV1o5LTE5ektaN1AweTJjVUszUnZSU3dUWWlVaTNEMTVUeFFuUkJpTkJvbGdJdVlaczBXTG94M01TSXBIVVBWZ05xMS1OZnhzWmp1SWpN0gHmAUFVX3lxTE9XVFZxSjY0VDlnLW02YU43c1Y0Ukh0TjZrVnk5eUFZeVgwUFlZM3FPRUdGaGdFdFQ3SmY5Q1llRmJaSDVrWDA2YllDLWV2dzVFUUdzYUlVRFlNV2E2OWo1N2ZXUEN5ZndHLTN5aWJmN1h4WGZSY25DMW83MlN3UDBkTzJZcmVzYTlYeng3bFlUWi1wZDViSmcxVUJFSF9qV1FCQkNFcW9INWhOUVg2dXllNTFVZldEcWJSWC00blAyYno2YnV4R2tIQV93OHUtb0dpWVJDM01YVjE3VWM4dWNxbWZKUVZn?oc=5"
+      },
+      {
+       "name": "MLQ.ai",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUV9KTXhBWW1JMGdnX2dfQmY2dTlsN3Mxa3VFN3o3X3ZXbWpta2VHSnoyYlBuS1VWU2JocDNNUkJMcjlYa1NXYjRTajFuVFRoTC1FbWs2V0VqaG9rNVQ5Y21qOTJEWTJFQ3FOTlpINXpocUY1d25iNkRRRFlYdHhnbVFwdm16Z29ETDdoS2RjUWtneWJfQnJ3?oc=5"
+      }
+     ]
+    },
+    {
+     "headline": "Anthropic promises data safeguards and vendor audits after Claude privacy lapses",
+     "summary": "Anthropic has promised stronger data safeguards and audits of its vendors after reports of privacy lapses involving its Claude AI assistant.",
+     "detail": "The report says the company has committed to tighter controls over how data is handled, including oversight of third-party vendors that work with it. Privacy concerns about AI chatbots are a growing area for regulators in India and abroad, since these systems often handle sensitive personal information. The specific lapses are not detailed in the headline.",
+     "analysis": "The credibility of these safeguards will depend on whether audits are independently verified and whether regulators in India and the EU request more detail.",
+     "sources": [
+      {
+       "name": "Business Standard",
+       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPSUhZOWpuQmR2ZENjMndEVldJSm9fdmZLWWE3aUQzbkJVVzNUUklWTWw0cjNPMm5zVmZNMGFRd1JwaGY3VnhtRVA2Vms0VlFxRTU0dEJrZjJzT1NaazlsSHFKTWtZWTBlRzFVc1daTGlGRlNWWGpXa3BrSmR2X0lCbDVjRWZ1N2pnM21Ib0M0N0hYYlJFQVBLemFOeG9RVTI0NElPcXJKRXNMUGpvbXp6VHNLczNxUllBWGZSYjh0SUlCekN3QzB1YWdyVm1UZTFydXo3T1pwUERicDJpY1R4TG1ISFYtV1ZXZkFRYTVfQmvSAfYBQVVfeXFMTU03bnRoc0FUblc5Qm1XUVNfbVlCX2IyQmdjTm5SYk1vd2FUOW5KN0daSXdDbWhxa0ZNM1dCUjZPSm5ycGIxUUIyS1dBY2c0NWQ4dVhpbUYwNDRFdTdKR3VfRW9nY1Y2TUZsVkhzX0NJd3F2b2VabTl6TkNNMkU2c3B5T3hBc3NmNVg0ZFBIMHN2c0dOeV9kT2k2RGE0cmx0WFExNmtWMFV3V1FiZkRvdlNhTHkyRUt4NkpjckhibzV5c0JxUE5qdnpWYmpJUTcxTWJ3WWd1c3VLUjEwQ1E3TUZwVHRab0dPTE1uN1NMYmRnQ0lLZU5R?oc=5"
+      }
+     ]
+    },
+    {
+     "headline": "C2i Semiconductors raises $15 million from Peak XV in India's largest chip startup round",
+     "summary": "Indian chip startup C2i Semiconductors has raised $15 million from Peak XV, which is described as the largest funding round for an Indian chip startup.",
+     "detail": "C2i is backed by the government's Design Linked Incentive scheme for semiconductors, which supports companies designing chips in India. Industry commentary has argued that India should first focus on mature-node chips before moving to advanced 2-3 nanometre technology, since mature chips serve many industrial uses. Funding rounds like this one show investors taking a closer look at India's chip design capability.",
+     "analysis": "The scale of the round is modest by global standards, but it signals growing investor interest in domestic chip design.",
+     "sources": [
+      {
+       "name": "DD News",
+       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSFVfSTY2U3hXSXZQLWhPejhWakJWSmw4elV1T01yRWdWR3lGZ0hTVGVxRjVBb09JVFlMQm5taHROaFhWRFViR0dWak1CM2JnQ2tEenl6dzlWSThJSVNoOXZVcWNMMkJCX0xmLXNjZHFJTE5sTGJoU1lBSXdBeTg1UjJLRGdienpvVDhzMDZZZUhSS0xaSENiNm40V1FXdUR6UHc5d2VJYlFGMDVCZEg1Ty1NZm1BMEhZSVQydTQ2eVJfUFRJNTJBVC1XanNZb1owdlFYNEpkVQ?oc=5"
+      },
+      {
+       "name": "electronics.economictimes.indiatimes.com",
+       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQNW94eXRWNmg3Ujl2Z3ExUmpfWXBYdFZuTk8yVUNad1hFMTN2ZFFhU0g3Q0JhQ01LcjBlcjlHMEU2UXIxc1pEMVBOdWhXTVVYSmxWa3BBM1JTRXo1TXlSRmpDRDdoT1prbmhYOENOZXlMS19kWTU2X3V0WmVULXhxMHQ0NjdLNHFTYklaSXFDYlAtYTV4QmJ2QmR2S2xRdDBzSWxJLVFhbzRyTzItYWFnY2JDMkVISUhwZ2RZLTctNmlScVBsUGc4R0pmTXEtem1JMUtnRE5uQ3l5NGtJUktkbVZFdW5LN1NfdXNhYnBnOTdyRTcycjN30gH8AUFVX3lxTFBqU2VWaUxQMkpuRGFGYWlMbmpBa25xcWNBZ19hT1ZMcXc2NEJhQ0gtOHA2dEs0RnE3MVY2b190RUt5aThjTC01UVJPVVcyaW12S0VNdHpJeWljMUluLXE4bnpOMkhxVkNRbG1KdVNab2xsdFhCYjFLbWVySGRQOVQ3WXFZNmsyRWxtQW90RDNxSnNhWk01RV85Rkdqc1ZROS14UWp2a0ExT194TDhySE9OWkZxLWpSbEM0akc3SS1Ud2NQMWtZZllfckJSY21KWWxWTGR3NlNYUXM2V2ZhYjNUVFNObl9ycjR4U3R1V3JybTlFMTNadGlYZ2lZZg?oc=5"
+      }
+     ]
+    },
+    {
+     "headline": "ISRO seeks private players as satellite demand passes 1,000; Gaganyaan now set for end-2028",
+     "summary": "ISRO's chief has said private companies will drive India's space ambitions, while satellite demand is reported to have reached 1,000 and the Gaganyaan crewed mission is now expected at the end of 2028.",
+     "detail": "ISRO is looking to private firms to build satellites and services, in line with reforms that opened the space sector to private participation. Reports also say the agency plans a large number of launches in 2027. The first human spaceflight mission, Gaganyaan, is now expected to take off in late 2028, according to the New Indian Express. Nasa's new authorisation law for $26 billion is a separate development in the US space programme.",
+     "analysis": "The Gaganyaan timeline and the pace of private participation will shape how much India's space programme can scale up.",
+     "sources": [
+      {
+       "name": "BW Businessworld",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaGZGMUNOSk9DV21nSjJlTVZwR2V6S0M3Rk5EYmUwV0k2aU1aZnBaSl95bllJZnNkMkx3djNrcDBNZGVRMzZhX0llX2pqRFVQRHlfNHA3RWN5am9kNE1hbzM1ZExKV0xWZ1ZGdDZ5TUFDSE9LSGZVaXVCV0g2WXNPcE1HZzJSWmQwTGtaTFV1V0sxVGV4Z2s2aGpjOHpfT2k3X2Qw?oc=5"
+      },
+      {
+       "name": "Business Standard",
+       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOSmlZT1dramZHeTlmdzZxd01ZUEdnenh1Y28wZnd4OHBoNF9kLVV1X0thUjhzaEZmWnRuMVVVYmVQMWFMQ0ZscnRXVy1LZnAxMUpPbzBJR2lRODdiYU15cXRFMXJoUHFPN0FKSGFjNl85TnpxVXVkQnBLbks5dG4zUjc2N3lFNnlqR3Nxc2xIV0NOeWJ3Q2VqNG03S19IcF9fVTZlbWo5dm1NVkF2T2pNTndwNFR5dGx4ZFNGcXdWSzRpcmdMSDZxVlBjSFh3bHUzVGQ3djN0bkdkZEHSAeABQVVfeXFMTWpCbmVIUXFoZEtEd2w0cTdjMGtfWXFTa1ZRdTJ1eFJVREpfa2FCcVh5aVhtem04MVNzZXVONDVnM09aT3p2TVBMS3pEZVFWaEtDZ0VQV1lQemU2amw0VGRMdzVUNVo5RG1UY0FmSGVlbDFsa0tTWnhMNmgwa0pSZk1sRGxBT21rSEJ6dW1Td1B4Q283UDBuODdmSWdpX0ZYcUVmSGp5Y1RQTm5helByS0FaVzFwc0RCc3E1QW1TQkR5eFBBUU03cUtFeFdxbjkzcGtFVjlCWFIzLXlzNWZSQTk?oc=5"
       },
       {
        "name": "The New Indian Express",
-       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUmVQUXkwUTAtN2RWWGh2SjhYVEhVXzBadTBPMV9GV05UVjEyT1FRbnJ1VldBclY4Y0RENU0tZkwwU0lxZTVVWXJ6OXFjb2tSVG1FOHZWcTNMc0p4UFRHWW1jV21famxjQXpzQjdlZlI4MFRVWmc3NWo3T09hbFFwNlNFc3JpN2NEdVZuUnFyeVk5aTZSbC1PUXhKWk5oWk5zMTlSbnVSejAyV3RRSXA0TFFpQXowNUJoclJpN3M5bDV2U3plMk9nbnV5YmFpZ1F1TnZ0VkVmZzVyWUlZVTl6VkpOMNIB8AFBVV95cUxPRzQzeEpzVjNVWExpem11ZjRaVU9kTE1ZY3ZpeGt3NFhsemExVVRWYzFocllVYmVZcVlxWkhDUFdnREREUXhqQmlDNnhVZTA3NEtnSjFxbk96SUdfaGt5NEpGenl2OUVQN1NtX0FyN1ZxLVkzTllWVTRzNUwwT1VVQm9qRWppSG9nSjUxN3BTZUlmRTU3dUlJa0phTHhkbmdlS2RWVmMwR0RpbGpTeDBDRXdWUDBzQ3ktd3dNaXh3azBESHM1cEdFRktFR3Z1eEtGYU85VzE2ZEhoWmx6b3RJMV9EbzF0bUJsTjZiRVhUVmM?oc=5"
-      },
-      {
-       "name": "The Indian Express",
-       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNd3h6cFlYN0E1YnpnSWtabzdOT3pPNnhLQ3ZaaldSVkRnc2Q3aE5SaXhZUnNVRGo3UFFMdlZUOXFzZ1NTMmdEeEZZbnFMRE1RZzV6Z0xEbnRjeTc3TDR4R3JvS2Z3NTEwNzAtVWctdTdUY2Y0eEJmYVRDenkxVDFvaVFpV3dOdHlOWjIwWGdObVMxaV9SMXVZVkJVSHRobW9jZnp6LV93VHppT01wQWZQV0dSZjhYRHdQYTdhZWRpdUdlZHJ6VGdkU9IBzwFBVV95cUxQX3IyMUU1UnZzbVZZcWZ4SmdQSE5RaUt2LVBxNkNCbmZsMmota3E5UC1iZlUyWkhmclp3a2xSVzFIMDJ3OUdkd2RIWjhnSE1ZZEtPdW81MjFEbTJYaWdSVm50XzA0TUczVkV6UmRDTFdnbnlXVGxGelNoZWlYY1RydGU2X242QkZoeDdidkxGUFRqOFhlYkdPckk4NHVpSFotdk1OaUpwUy0zMTk1eVRHSm5pNHI4TUtkRDNhaGpBZkoweDBaNEt6UXVkVEN0Um8?oc=5"
-      }
-     ]
-    },
-    {
-     "headline": "Report links Megaspeed to a route for Nvidia chips reaching China",
-     "summary": "The New York Times reports that a company called Megaspeed became a conduit for Nvidia chips to reach China.",
-     "detail": "Export controls restrict advanced AI chips from being shipped to China, and reports of intermediaries are a central concern for US policymakers. The report comes as China has criticised new US chip controls, and Trump has said he will not sign a bill putting tight limits on AI chip exports. Companies involved in such chains typically face scrutiny over compliance.",
-     "analysis": "Chip export enforcement is a live policy battle, and the Megaspeed findings could shape how the rules are tightened in 2027.",
-     "sources": [
-      {
-       "name": "The New York Times",
-       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM3RvREZWSWxUa3czTG81X2N6SVFQQ2VjZ0FveFJxSXVsVjUwWmhhR2lJbFpLSGdoaUw4aHBmZUlTaE5iMkp4ZkV1NjlYQWhuQk13NVZJVk1rN0IxWHp2RnNVMDNWUkNtekJKYjZWdXBDSXkxLTQ2TVNvbEt3X1V3NVZCcXNQYnQ0QXRIaUVvMnJOd05COHJwQ0stbw?oc=5"
-      },
-      {
-       "name": "Forex Factory",
-       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZ3hMOXdmT0N1djRIR0ZtOF93ZkdEZkx3TWJsZ2tnbGJCR2lDNFJLbVJmblNiclpxZElnQXRoZ1pKckZNMy12SmRYNEtocC1OTTdJUU1ybF9YX3ZpZ0NCSnhmMkhrU2RmVEMyTWdBTWNWRjdPOXYxVmh3Zmpkc29zYWkyb2Izb05uVG5SUWtOdDlDU3JhYmfSAZsBQVVfeXFMT0JROW9zZFE4cGNyeVBrTVpEdFhiNi1mWHdKakM4bVd2Qk5zN09YcGpIUUJUTVp5azg0Yy1yY3ExNDlpNEF1QTlvX0RuY0xncU1FUGluNGQtTzFsUlBBWkMxRHZnTmxKRXAxUmlNM2thSjdHc0x5SEs4YXJvN3Vpamk5ZFVYOWJ6cXRWVVVXLTZnQmN0MXdWNVYxeXc?oc=5"
-      }
-     ]
-    },
-    {
-     "headline": "Zoho confirms hackers stole customer data via two employee accounts",
-     "summary": "Indian software firm Zoho has confirmed that hackers stole customer data after compromising two employee accounts.",
-     "detail": "Zoho says customer passwords were not exposed, according to one report, while others say customer information was taken. The breach is notable because Zoho serves many businesses, and small firms that rely on its software may need to review their own security steps. Separately, a Bank of India cyberattack reportedly drained 67 accounts of about Rs 5.22 crore.",
-     "analysis": "Attacks through staff accounts are a common route, and the case is a reminder that cloud vendors' security affects many downstream customers.",
-     "sources": [
-      {
-       "name": "The Hacker News",
-       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQ1JJUE5XV1RCLWtVVHlOVDRBVkNrY3JTTmd6VHlIeHBlVnp1dzF0dDF5eGd1OHk5Sk5PYURPcWYzcHdmQ0lQQ3pwcElqUjFLLVlyX2sxLVRuT212R191UkhlQUlWR2xXS3NmUHEzWEFDUkZzdDVpdWhPWUgyMXd3NA?oc=5"
-      },
-      {
-       "name": "NDTV",
-       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObU53R2FEQ0FJXzZsSjBNaUhKSkpVZlp5dHlxVjl5cEdMOHdyZmE3WUtueGhyN2RTd1ZtY29MaTBTNmFlX0ZGdV9sa0hnS2sxVnlLeXpqVW9IUlhuSnJZNmlsUEJWcVBLYURuNnhHM2xQalRCNjctZmowTmZPMDE5THBjZWxqcGJMeE9MeWtyNVZMdGhYZHpuUlBQVC1xWENkQ0RiYWFjMS10TUFEZ01HR3dNdVlqTWpLN0ZR?oc=5"
-      },
-      {
-       "name": "bfsi.economictimes.indiatimes.com",
-       "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQUWJCZkx0NXlKQ0czejItN3lwTjJ3ZnhGYUlqLWMwWnJKUnM4QkFfc2RURFhjTHByQnpPSFpXd2xsMm1Vd0RJNTR6OTEzRl8tWFhNYVhYd3lhczhLWGNxZ2RzQ3hQRWctVjFOaG1BNk1QLUZFN3BybzVyajRsLVBadXdQbEhZMDBkQ0RoOTl0WlYwUTl2ZW1KSXF2UnpxOUJnYkhUQTF2bWxHa1V6ZUdWT1NsN1o0dUY2Z3poMEYyUW5ueGhkUmdhVTc1ZnplQldTaW5kNWdscnh3YWNNU0w2bFk2Y3ZnbG9BVko0SzdZb2NpbzBmVk5nYjd6MDNUQdIBgwJBVV95cUxQYVA5d1l3UnZsQnBWN3FTZWIyOFNxZnJVYzgyMEZwYjBlYkZSS0E5LWZwLVA3bmdJSmpxVEtXcHB3VllBZjhWYXJkVE9kX1pCZEx6OXluZkI5UWpBOFM4T3Z0VVl0Q25CaG1ubDQ2ZE9nZmZhWVp1bW55MkkzZEdneDRGSlJseGVHU3cwM0hocHV2Smg4VFctLXpTVmhTNDU4YzgwbUFHODNMUGlFb1VYejVmbk9BbTJfLW5tVGhqUXhJUHQ3WFh5dWx1bUlLUmZ6Uzk4S2E5Y19ISmhpc0ZwcW9IYjV6RVBZdnpJSGlUQ2RVWWZKNWlBZm9tWTBCUWNEUk5F?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUk1JWGprQlEwbERELVhxVmVQc0hzOS1XSmRfck9iUzdUaEpCTkt2LWlURXh4b1g3TnlqUFNTRVNRcDRjVkZ2NWQ0SFZtQlZTd3BpVmZGYmNKcjZSRUxhdE4xWHZ0a2p5UTJjVGJFbGRRUUdnQ044eEx0ZjVuT3NJMXVRS1B4cHVmUnJ6NGVfWFh5OHJ0b0poM2I1elpKbGpzQ0JCLVROXzR2OXdYVGlZSDJhSVNLX1lzYWdJeVEzMkzSAc4BQVVfeXFMTi1xdFBCbURrWnNTV2NIZTE2QzBHLThGM3UxSkFCZHowOG1XNUg3LUR6VVhyQVhQb3JLdExvU1dhWWd3alJtSC1heF9DRjFnb2IxTm4yNGJHcWNfcUJmRksxa0QyNy1INE1sdVVTUzBPbzc0M1FpUjVHZUtjVTZMQUtQQ2U4Si1sQ2JrSG5ESTd2cXpNeGYyNXhIdWQ2ODZQYkV0OHdVbXJTRkVfbnk2RGpOUWx6MUhmQ1A0NXZCSDhob0xGYmZUR0VzWmktQ0E?oc=5"
       }
      ]
     }
@@ -662,66 +640,26 @@
    "title": "Science & research",
    "items": [
     {
-     "headline": "India's first hydrogen train completes Sonipat-Delhi trials",
-     "summary": "India's first hydrogen-powered train has completed trials between Sonipat and Delhi and is set to run on the Delhi-Jind route after safety clearance.",
-     "detail": "Hydrogen trains use fuel cells to generate electricity onboard, emitting only water vapour, which makes them an alternative to diesel on non-electrified lines. The government has said a hydrogen train for Delhi is coming soon. The key challenges for such systems are the cost of green hydrogen, storage on board and refuelling infrastructure.",
-     "analysis": "The trial is a milestone for hydrogen mobility in India, and its economics will depend on how cheaply green hydrogen can be produced and stored.",
+     "headline": "Korean team demonstrates offshore hydrogen production on a floating barge",
+     "summary": "Korea's KRISO research institute has demonstrated hydrogen production offshore on a floating barge and says it has secured the core technology.",
+     "detail": "Producing hydrogen at sea, for example by splitting seawater with electricity from nearby wind or solar, could avoid the need to pipe water to shore and allows use of offshore renewable energy. Demonstrations of this kind move a concept from lab scale to a floating platform, which exposes the system to waves, salt and changing power supply. Hydrogen production remains expensive, so cost and durability will decide whether it is competitive.",
+     "analysis": "The next milestone is long-duration operation at sea and a clear cost per kilogram, which the headlines do not yet report.",
      "sources": [
       {
-       "name": "Swarajya",
-       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOWHVSMFBubHk5alcxeGt0Q1pjUVhwYnhnZ0p2cFlHVm9mMHNVQXEteWZyaDVsUnpsQXRWVEJ3NGdYVkZRRTlJTVpkS2JBR3JwenlWanN6QVVsdUVYZUlnWU1kMmxWYzlHZDBGcGwtWlpLanR0bmQ3akZLV19vNW5TZEw0UGoyWDNIeFZTWkhCeG1pb1Yxd0JFN09IUUdJaWZ4WjdtTUtvUjctYXl1cFRiZ3NSZG5sODBsazlhUHUtY2cwVFByOHFQNV9BSkQxVmpBWmxsa1ZYNUVweW5tM2dfQVBTemhkYXphdXFv0gH7AUFVX3lxTE14WWZ6aEdqZHZMRnNmWmc2ZnVUYTJmODVpRnhoX2FTbXhlRm0wTmJGRXVZY1lURUQ3RTNyVU9JSTBPSDZjTVdQTkxjZHlWQW1ZWklGcllkVGpkTDBta05mcjA3dXk1UUZWVWFBWmZER3Iwb09obzNZYThyUXBNanU5R3dFcHZYRUp4Z3NrWFBKUUluZ0RWTHlYMXMyYkNzb1JPX0ZubzQyQ1Rlbmd4SFllM3czUjhIbVBpYWFLenZUQm01TUljYVh1bzUzZERWVy1DSEpJdC1QUkdaZERvajdfbTc2ZjV4TTNKSURjMGxPTlVTMFB4b3pZUTJF?oc=5"
-      },
-      {
-       "name": "The Economic Times",
-       "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxONEhlM0VnbzF3MW12LUU0WlZVVTNNUXFHdUNiSVZXdUNmTmhIcm5wYUVSZm80dGZWY1M1UEtYVFItZ0ZJOGI2bkdYNHdOcGl6UTYxQjVIemNId1JhM2ZLYlg0ZWY4QjRHWHc2VWx2UWphZjd3M3dncVkyMlpDZzlTMklnQm5XazNmMDhvU0RuTmtrNGN1bE56SUVTSUdRNm1HWnF1U1VZLUxUcUgzR3JweTBHWXowWUJPNm1OQXI0VzliWnZwQUxxXzgwclVqUklxMFZ1dHp0cjhwTnhLekZOWmhBWGs3di13c0VsVldkR0RpZS1nLW1IeGFQQ1RWRXYySHg4RzdYUG5FcUpRQVk1RmFKN0FuQ284ZHc2bWdoVTllb2NFWk43QzdJQjhmNVllSUdyNzlteW5BNks0bjZMSnFXeG9ub3VpOGlocdIB0gJBVV95cUxQUW1CU3JjVFVfc2ExZkNaVW9XaXdBVG0yQ0FQaGRMVmYzdThIYk9iTFRXMFNKYUd3dlRpQXlLbVhMLTltVW1NS1VKZmZ5ak9Ga0I1dllLcW9XQXExQkFMdlZNQkFOb0RQOUlPbF84T2hRNVpzWE5ycGQ3emNQTFFXYjN3VEQ5MUY4OWVPTDVsRzA4ZW5HR1JLcFBPeGRHMnhrUEhjZXN0QU9hczdSTklUQVlRZDBIQXNwUkRWLVRLZEg2Z1ZTdXcya29xdGFSa1NKRFZuZWw2X3doLXBwTml1UG5wUW1xSFd4X3F2UUtJM0tPc1dBSWJYbGY3c2w1MnNMNzF0Zml1WG1TTTk4N3E1XzVkb1c4NjFNTWgyWExabGxGUGRLcU9LX0dkWDRfaVd1eldINzFIRS03TnRpdWhwSTN2V21XLVBhdDN3NjZlMTZvUQ?oc=5"
-      },
-      {
-       "name": "Renewable Watch",
-       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLVlDMmtXOVFZV1h5aDctdWFzTThCeDNFZW1yWGZzdURvRlVuLW1Dc2N0OGVMcE9WNnEzSm5scC1Ta1l6bjdqUkUzY2xRQVlkcnZPNjJwZUo5b0pZWHhqTXR2V0dvZm5LRXJUMllMZWI0R3M2WDAxYkt4SUdaMXJUU0N0WENFWktTXzhUczB1dTdzQ1N0ejBBTFhZVlk1UQ?oc=5"
+       "name": "Businesskorea",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE01OU96TEprZGlsU1ZiMTVGQmJwNTRPMV9wd3hRZXotZFRTMFpwRmdrSGVqOW01VWt5dDV4UjZkbHBRdUtGUHlmWnJvV2hORGpoeGlocjUxSUxUc01xcHlvaWpzazFLSndPNHQ4V3V4V2pJaVY3?oc=5"
       }
      ]
     },
     {
-     "headline": "Single catalyst could handle hydrogen production, storage and release",
-     "summary": "Researchers at UNIST in South Korea report a single catalyst that works across hydrogen production, storage and release.",
-     "detail": "Hydrogen is hard to store and transport, and most approaches need separate materials for each step. A catalyst that can help in all three stages could simplify systems and reduce cost, though the work is reported at a lab stage. Similar work on solid-state hydrogen storage for heavy trucks is also appearing, showing the field's interest in practical storage.",
-     "analysis": "Lab results are a first step, and the key question is whether the approach holds up at scale and under real operating conditions.",
-     "sources": [
-      {
-       "name": "StatNano",
-       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbWJETEFhWktiZ2dFMGlGQTlMdk5ZbkxTdkNnZ1hEeklqcExDNXRrWWNva3lfdkZCalFsZi1sTGxzdHFsOWhUQXpwcG0tRWQ2OE55RUpiUm1tTDNybXd1dnVHa0NQQjF6ZXZJQzBsaVJzc2JMU2ttVDB6Z0ZvMzVrcjlkYWk5M21mcVlySGRzblU3ZjY1R2ZGU0gtWTR5TGhmaWJmSWFCamwyUdIBrwFBVV95cUxQMTVXN0lPSThuT1Z5NHhiaElQMjRZanQzUERDWWY2WG5SQjJ5M1FtbkN6VmtZT0tQR2twcjRvSDRubElUYnJreHhmYnBQSEJ2UXBVTXMwX25vaUxVN0dWTm81bTRDeWNqNVdhYkF6U29ZLXltUVhnNTBzRlpoMnB1bjBBRTV2cmhaSjNVc2ZNd0JRakRNMk9XOWpTU0pLS0N2TEpBSXd0UUViSE9DR3RN?oc=5"
-      },
-      {
-       "name": "Rare Earth Exchanges",
-       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSTZiTVdEZXg4RzV0enpDTWtTR0dCU3ptamcxcDFBVkhocmRsUlNvUlBNVlhOQXhfOXJxTUw2S1REVWxyNGh1X2ZJcUZmZlZZeDNGNlhBd0ZqSEZVYk1qeTFGTWw5Z1pXVVNnaTZpMWN1dnFPSnEzVzE2UVMxNnQtSTVnMA?oc=5"
-      }
-     ]
-    },
-    {
-     "headline": "Machine learning links electrochemical modelling to CO2 reduction",
-     "summary": "A new study combines machine learning with microkinetic simulation to model the electrochemical reduction of CO2.",
-     "detail": "Microkinetic simulation tracks the sequence of reaction steps on a catalyst surface, which can be slow to compute for many candidates. Using a machine-learning model to speed this up lets researchers screen catalysts more quickly. CO2 reduction is important because it could turn captured carbon into fuels or chemicals, a field that also includes photothermal approaches reported this week.",
-     "analysis": "Faster simulation helps narrow the search for catalysts, but the lab validation of the best candidates is the next step.",
+     "headline": "Light-driven catalyst makes hydrogen peroxide from water and air using spin and paired active sites",
+     "summary": "A study on ZnIn2S4 describes a catalyst that boosts the production of hydrogen peroxide using sunlight, by tuning how its active sites and electron spins interact.",
+     "detail": "Hydrogen peroxide is an industrial chemical and a potential clean oxidant, and making it with light instead of energy-intensive chemical plants would be useful. The study combines spatially adjacent redox sites, where oxidation and reduction can happen close together, with spin polarisation that affects how electrons move. In plain terms, the design arranges the material so that the electrons and chemical steps line up more efficiently. Such work is at the laboratory stage, and real-world output and durability still need to be proven.",
+     "analysis": "Progress in photocatalysts like this one matters for greener chemical manufacturing, but the key test is stability over long runs under real light.",
      "sources": [
       {
        "name": "EurekAlert!",
-       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5UNE1qY1kyeXQ5LXA4ejd3Y2Z3WC1tTzJoNi16TFZIUEpDaXBNdzRKNE93NTR5bEZtUHMtRlhTVVZnOGFtZXBGbExNY0JRTkxSaEx5TEl6Z3lHWWhl?oc=5"
-      },
-      {
-       "name": "EurekAlert!",
-       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBtWFNsQ3VmUnRTTmxtZWhOR3M5c0tyeVliNS1lRXVGVUdQSFlsTlk4SmdMUm8yci03M2V3MHVUX0J2MUg4Vmg1RzdLd2d3cE5HakduS3I3THZNc25G?oc=5"
-      }
-     ]
-    },
-    {
-     "headline": "New arXiv paper: speeding up catalyst discovery with 'force-guided flow matching'",
-     "summary": "A new arXiv preprint describes a method called CatPass that aims to estimate reaction barriers on catalyst surfaces much faster.",
-     "detail": "In plain terms, the reaction barrier is the energy hill a chemical reaction must climb, and computing it usually requires slow step-by-step searches. The authors combine a generative model with physics-based guidance to propose paths and estimate barriers without exhaustive calculations. Such tools are meant to make it cheaper to screen many catalyst surfaces before running experiments. As a preprint, the results have not yet been peer reviewed.",
-     "analysis": "If the approach holds up, it could shorten the time needed to find catalysts for hydrogen and CO2 chemistry, but independent testing will be important.",
-     "sources": [
-      {
-       "name": "arXiv",
-       "url": "https://arxiv.org/abs/2612.48191"
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBjQ01HUDZzWUJpLWpTQ1pFVUVzVEMwbmpuQmROZXZZRmwxbjZzb1dSdFpRSV91M2o0LUY3ODJJWXVhV0d5aXhPWTRGaXNBY09aV0ozN3NzaHJVWWxz?oc=5"
       }
      ]
     }
@@ -732,33 +670,45 @@
    "title": "Hidden gems",
    "items": [
     {
-     "headline": "Scientists make wood that glows blue-green for years without electricity",
-     "summary": "Researchers have developed wood that emits a blue-green glow for years, using a naturally luminous fungus and no electricity.",
-     "detail": "The team tested the approach on four wood species and found that moisture affects how bright the glow is, while fungal growth can affect the wood's strength. A wearable necklace made from the material shows possible decorative uses. The work is at an early stage, and the trade-off between brightness and structural strength is the main open question.",
-     "analysis": "The research is a curiosity for now, but it shows how biological processes could be used to make materials that need no power source.",
+     "headline": "Life on Mars may be hiding just 2 millimeters beneath a crust of salt, new study suggests",
+     "summary": "A new study suggests that any life on Mars could be sheltered only about 2 millimeters below a crust of salt on the surface. The Starlust.org report was published on 31 December.",
+     "detail": "The report says the salt layer may offer a protected zone where conditions are more stable than on the exposed surface. Mars is cold, dry and bombarded with radiation, so researchers have long looked at underground and near-surface places as the most likely spots to find any surviving microbes. Salt can absorb moisture from the air, which is one reason scientists think salty crusts might hold small pockets of water. The headline is the only source available here, so the exact method and the strength of the evidence are not clear from the report. It is still an early finding and would need confirmation from future missions.",
+     "analysis": "The claim is hedged ('may', 'suggests'), so it is best read as a research lead rather than a discovery of life. It is a useful reminder that the most promising places to search may be very thin layers, not deep caves.",
      "sources": [
       {
-       "name": "Earth.com",
-       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOGdWVXNJNlptTVBFRk5FQ0hmYmk1MWZfVjdBb3NqRy01SkNHQi1acTl6V21xTWhhRWdYWEt3bHIzOHdSV2dMM1hUellWVEZ3bHlQRHN0X3JsR2lkWFJOZGp3MEVQRkpEdHViRlRuNVZqZmdNQ1pNUHViMjNvWTJDNWRRdloxcUE0MzFLcmJSYWRrbzZXOVVOUFRJVTh0RlBOV3JnRWFVOU1MUjNaMU5JYmFsc3g4Mmh5SlRrSDBzbUk0QQ?oc=5"
+       "name": "Starlust.org",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcFMwTnpWcUQzM2tfTUEyZ2hQSVR0RmFkb2VFT3preVBFSWotTHUzZ0I5R3ZpSmkzVllDVThlOWlxamtOX2Fqbm9Pa1VRYkdVSDJpQW9vQ19WV2FCb2M2d1pkVGQxQ0JneWZtSFk2LVZQczRYanNKamM3RkJEbWJFRmV6b3NIdzk1bGNNMWVZeEVMZ0RIajU3VjJicFVCb3l6YUNSMi1yTGxyUlNxSWhB?oc=5"
       }
      ]
     },
     {
-     "headline": "Melanistic jungle cat photographed in Ranthambore National Park",
-     "summary": "A jungle cat with a fully black coat was captured on camera at Ranthambore National Park in Rajasthan on December 15.",
-     "detail": "Melanism, or a dark coat caused by extra pigment, is a known variation in wild cats, but sightings are rare. The report notes that this is not the first camera-trap record of the coloured small wildcat from the park. Camera traps are a common tool in Indian wildlife monitoring, and such records help researchers track rare variations and population health.",
-     "analysis": "Repeated camera-trap records help build a picture of the park's wildcat population and what habitat conditions support it.",
+     "headline": "A second life in Delhi: The little-known hospital giving Bhutanese new livers",
+     "summary": "Kuensel Online, Bhutan's news outlet, reports on a little-known hospital in Delhi that is giving Bhutanese patients new livers. The story was published on 31 December.",
+     "detail": "The headline describes the hospital as little known, and the story focuses on patients from Bhutan who receive liver transplants in Delhi. Many patients in smaller countries travel to larger medical centres abroad for complex surgeries that are not available at home. Liver transplants are long and costly procedures that depend on donor matches, specialist teams and follow-up care over many months. The headline does not give figures on patient numbers, costs or outcomes, so those details are not included here.",
+     "analysis": "The story highlights how cross-border medical care between South Asian neighbours can quietly change lives. It is a reminder that important health services often go unnoticed outside the region they serve.",
      "sources": [
       {
-       "name": "Mongabay India",
-       "url": "https://india.mongabay.com/2026/12/a-new-jungle-cat-captured-on-camera-spotlights-melanism-in-wildcats/"
+       "name": "Kuensel Online",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdjBHRk84bzVzQlVFcDlVOENpRnZ2MWVvcUNtTmFoa1N3V3JlTTNDdDhSaGpjbnFFQ2JjcjhPcTNPQ25CeDh1Mi1obUlhcTd6ZzFYSmI5Zjg5UWd3VUs2MmZUUjZDNHYxNGFhR1NuLWRkR0ZSNk1lenV1T2pnb3QxdFFmSXhQMFFlZFJVRmxwbmoyMXpFcmhmYUZaUXg5a2F0c2JXSTgxdV91SHc?oc=5"
+      }
+     ]
+    },
+    {
+     "headline": "Nearly 60% keep New Year's resolutions for a year, Swedish study finds",
+     "summary": "A Swedish study reports that nearly 60 percent of people keep their New Year's resolutions for a full year. Chosunbiz published the story on 1 January.",
+     "detail": "The finding runs against the common idea that most New Year's resolutions are quickly abandoned. The headline gives only the headline figure, so details such as how participants were chosen, what kinds of resolutions they made and how success was measured are not available here. Researchers who study habit change often point out that goals are easier to keep when they are specific, tied to daily routines and easy to track. Because the figure depends on how 'keeping' a resolution is defined, the number should be read with that in mind.",
+     "analysis": "The result is a fresh angle on a familiar new-year ritual and suggests that long-term follow-through is more common than popular belief assumes. Readers may want to look at the full study to see how it defined success.",
+     "sources": [
+      {
+       "name": "Chosunbiz",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQ2wwZmFRU3JMX1JiR0JBbDUwVlBWcFpGa1g0RHplalV1SDVXckFnYlU4bmVLWlpYbTV0dU1reXpWX0xVSUJFeHZPUmNYRnlEV3pzdTByLXdHczdHSUloQjdxcFZoUkhrb3ZuNkpNRFplZkZOa29xRGpZWDZlcjc0TdIBlAFBVV95cUxNSVJKQ2tKMXBSWTY5cWhIOGFpdWc4Wng1MTg2NVplT0NpTHJnSmJjdXdBUGo5RmpYZUtPZXc2emk5TUJZVDBfUE9VQ25ZWVFGWUo2ZnRYMUk3NlUwZ051cjBjam9nX2F5Y1ptT213cmM4M3pNeHppbmNQR2lmWm90aDRaS3pBS0ZpdmxpU0FqWnFGRERw?oc=5"
       }
      ]
     }
    ]
   }
  ],
- "date": "2026-12-31",
- "generated_at": "2026-12-31T11:56+04:00",
+ "date": "2027-01-01",
+ "generated_at": "2027-01-01T12:16+04:00",
  "model": "claude-haiku-5-5"
 }
